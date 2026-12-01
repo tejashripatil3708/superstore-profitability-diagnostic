@@ -1,0 +1,35 @@
+SQLite Query Optimization Report (EXPLAIN QUERY PLAN)
+====================================================
+
+Benchmark Query:
+SELECT
+        o.region,
+        p.category,
+        c.segment,
+        COUNT(*) AS line_items,
+        ROUND(SUM(ol.sales), 2) AS total_sales,
+        ROUND(SUM(ol.profit), 2) AS total_profit
+    FROM order_lines ol
+    INNER JOIN orders o ON ol.order_id = o.order_id
+    INNER JOIN customers c ON o.customer_id = c.customer_id
+    INNER JOIN products p ON ol.product_id = p.product_id
+    WHERE o.order_month >= '2019-01'
+      AND o.region = 'Central'
+      AND p.category = 'Furniture'
+    GROUP BY o.region, p.category, c.segment;
+
+--- BEFORE INDEXES ---
+  (9, 0, 216, 'SCAN o')
+  (28, 0, 53, 'SEARCH ol USING AUTOMATIC COVERING INDEX (order_id=?)')
+  (42, 0, 53, 'SEARCH c USING AUTOMATIC COVERING INDEX (customer_id=?)')
+  (58, 0, 53, 'SEARCH p USING AUTOMATIC PARTIAL COVERING INDEX (category=? AND product_id=?)')
+  (64, 0, 0, 'USE TEMP B-TREE FOR GROUP BY')
+100-run execution time: 910.00 ms
+
+--- AFTER INDEXES ---
+  (9, 0, 94, 'SEARCH o USING COVERING INDEX idx_orders_region_month (region=? AND order_month>?)')
+  (14, 0, 36, 'SEARCH c USING COVERING INDEX idx_customers_id (customer_id=?)')
+  (19, 0, 42, 'SEARCH ol USING COVERING INDEX idx_order_lines_order_prod (order_id=?)')
+  (24, 0, 37, 'SEARCH p USING COVERING INDEX idx_products_id_cat (product_id=? AND category=?)')
+  (30, 0, 0, 'USE TEMP B-TREE FOR GROUP BY')
+100-run execution time: 113.41 ms
