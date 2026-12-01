@@ -4,7 +4,7 @@
 
 An end-to-end data analytics portfolio project combining **Python (Pandas, SciPy, scikit-learn, Matplotlib/Seaborn, Plotly)**, **normalized SQLite ETL & query optimization**, **Excel executive reporting**, and an **interactive GitHub Pages dashboard**. Every metric below comes directly from executed notebooks and verified SQLite-to-Pandas reconciliation.
 
-- **Interactive Dashboard (GitHub Pages):** `https://tejashripatil3708.github.io/superstore-profitability-diagnostic/` *(live once published & Pages enabled)*
+- **Interactive Dashboard (GitHub Pages):** [Live Interactive Plotly Dashboard](https://tejashripatil3708.github.io/superstore-profitability-diagnostic/)
 - **Executive Memo:** [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md)
 - **SQL Queries & Optimization:** [queries.sql](queries.sql) | [Query Optimization Report](reports/query_optimization_report.txt)
 - **Data Dictionary:** [DATA_DICTIONARY.md](DATA_DICTIONARY.md)

@@ -5,8 +5,8 @@
 ---
 
 ## 1. Project & Portfolio Links
-- **GitHub Repository:** `https://github.com/tejashripatil3708/superstore-profitability-diagnostic` *(pending remote repo creation & push — see Step 14 publish instructions)*
-- **Interactive Dashboard (GitHub Pages):** `https://tejashripatil3708.github.io/superstore-profitability-diagnostic/` *(active once Pages is enabled on `main` -> `/docs`)*
+- **GitHub Repository:** https://github.com/tejashripatil3708/superstore-profitability-diagnostic
+- **Interactive Dashboard (GitHub Pages):** https://tejashripatil3708.github.io/superstore-profitability-diagnostic/
 - **Local Dashboard Preview:** `docs/index.html`
 - **Excel Deliverable:** `reports/Superstore_Profitability_Diagnostic.xlsx`
 
