@@ -1,0 +1,794 @@
+Customer ID,Customer Name,Segment,recency_days,frequency,monetary,total_profit,avg_discount_pct,R_score,F_score,M_score,RFM_total,rfm_segment
+AA-10315,Alex Avila,Consumer,185,5,5563.56,-362.8825,9.090909090909092,2,2,5,9,Hibernating / Low-Engagement
+AA-10375,Allen Armold,Consumer,20,9,1056.39,277.3824,8.0,5,5,2,12,Loyal Customers
+AA-10480,Andrew Allen,Consumer,260,4,1790.5120000000002,435.8274,1.6666666666666667,1,1,3,5,Hibernating / Low-Engagement
+AA-10645,Anna Andreadi,Consumer,56,6,5086.9349999999995,857.8033,6.388888888888888,3,3,5,11,Loyal Customers
+AB-10015,Aaron Bergman,Consumer,417,3,886.156,129.3465,6.666666666666667,1,1,1,3,Hibernating / Low-Engagement
+AB-10060,Adam Bellavance,Home Office,55,8,7755.62,2054.5885,4.444444444444445,3,4,5,12,Loyal Customers
+AB-10105,Adrian Barton,Consumer,42,10,14473.570999999998,5444.8055,24.000000000000004,4,5,5,14,Champions
+AB-10150,Aimee Bixby,Consumer,42,5,966.71,313.6597,13.333333333333334,4,2,2,8,Recent / Potential
+AB-10165,Alan Barnes,Consumer,26,8,1113.838,220.813,13.571428571428571,5,4,2,11,Loyal Customers
+AB-10255,Alejandro Ballentine,Home Office,167,9,914.5319999999999,264.5675,10.0,2,5,1,8,At Risk
+AB-10600,Ann Blume,Corporate,51,4,1515.862,-274.9604,37.5,4,1,2,7,Recent / Potential
+AC-10420,Alyssa Crouse,Corporate,233,3,925.8,-62.1342,32.0,1,1,1,3,Hibernating / Low-Engagement
+AC-10450,Amy Cox,Consumer,12,7,5527.846,1366.0098,18.888888888888886,5,3,5,13,Loyal Customers
+AC-10615,Ann Chong,Corporate,7,5,2537.6859999999997,298.8273,11.11111111111111,5,2,3,10,Recent / Potential
+AC-10660,Anna Chung,Consumer,283,5,657.316,-28.700399999999995,18.333333333333332,1,2,1,4,Hibernating / Low-Engagement
+AD-10180,Alan Dominguez,Home Office,30,8,6106.88,1869.9294,5.833333333333333,4,4,5,13,Champions
+AF-10870,Art Ferguson,Consumer,42,7,2052.908,317.9712,20.0,4,3,3,10,Loyal Customers
+AF-10885,Art Foster,Consumer,417,4,861.565,-163.1175,25.71428571428572,1,1,1,3,Hibernating / Low-Engagement
+AG-10270,Alejandro Grove,Consumer,279,5,2582.898,732.7399,1.4285714285714286,1,2,3,6,Hibernating / Low-Engagement
+AG-10300,Aleksandra Gannaway,Corporate,119,4,367.548,59.288399999999996,8.0,2,1,1,4,Hibernating / Low-Engagement
+AG-10330,Alex Grayson,Consumer,9,5,660.972,-5.137100000000006,23.333333333333332,5,2,1,8,Recent / Potential
+AG-10390,Allen Goldenen,Consumer,115,5,200.945,69.2784,22.499999999999996,2,2,1,5,Hibernating / Low-Engagement
+AG-10495,Andrew Gjertsen,Corporate,79,8,2356.855,295.6668,20.476190476190478,3,4,3,10,Loyal Customers
+AG-10525,Andy Gerbode,Corporate,846,4,1455.038,-152.7613,15.555555555555555,1,1,2,4,Hibernating / Low-Engagement
+AG-10675,Anna Gayman,Consumer,98,7,3489.0396000000005,-246.42570000000003,16.133333333333336,3,3,4,10,Loyal Customers
+AG-10765,Anthony Garverick,Home Office,78,4,170.584,-8.431000000000001,46.0,3,1,1,5,Hibernating / Low-Engagement
+AG-10900,Arthur Gainer,Consumer,97,10,4510.797,343.6824,16.66666666666667,3,5,5,13,Loyal Customers
+AH-10030,Aaron Hawkins,Corporate,13,7,1744.7,365.2152,9.090909090909092,5,3,3,11,Loyal Customers
+AH-10075,Adam Hart,Corporate,35,10,3250.337,281.189,13.5,4,5,4,13,Champions
+AH-10120,Adrian Hane,Home Office,61,7,1735.5140000000001,-2.3145999999999773,23.75,3,3,2,8,Loyal Customers
+AH-10195,Alan Haines,Corporate,56,4,1587.452,-378.5509,35.0,3,1,2,6,Hibernating / Low-Engagement
+AH-10210,Alan Hwang,Consumer,7,9,4805.344,1308.5546,9.23076923076923,5,5,5,15,Champions
+AH-10465,Amy Hunt,Consumer,231,5,2495.3916,-196.12009999999998,14.000000000000002,1,2,3,6,Hibernating / Low-Engagement
+AH-10585,Angele Hood,Consumer,22,4,738.504,83.96300000000001,12.000000000000002,5,1,1,7,Recent / Potential
+AH-10690,Anna Häberlin,Corporate,412,12,7888.294,1298.0166,21.73913043478261,1,5,5,11,At Risk
+AI-10855,Arianne Irving,Consumer,14,10,4375.786,867.7271000000001,7.222222222222223,5,5,5,15,Champions
+AJ-10780,Anthony Jacobs,Corporate,76,7,4867.344,150.71300000000005,8.666666666666666,3,3,5,11,Loyal Customers
+AJ-10795,Anthony Johnson,Corporate,167,7,4501.391,1158.7064,8.333333333333332,2,3,5,10,At Risk
+AJ-10945,Ashley Jarboe,Consumer,86,7,1839.24,521.1351999999999,4.0,3,3,3,9,Loyal Customers
+AJ-10960,Astrea Jones,Consumer,75,3,629.2479999999999,60.4265,4.0,3,1,1,5,Hibernating / Low-Engagement
+AM-10360,Alice McCarthy,Corporate,29,5,814.012,194.9878,12.5,4,2,1,7,Recent / Potential
+AM-10705,Anne McFarland,Consumer,163,8,5664.022,1085.7326,6.363636363636363,2,4,5,11,At Risk
+AO-10810,Anthony O'Donnell,Corporate,503,1,161.28,12.096,20.0,1,1,1,3,Hibernating / Low-Engagement
+AP-10720,Anne Pryor,Home Office,42,8,1638.554,285.7888,16.315789473684212,4,4,2,10,Loyal Customers
+AP-10915,Arthur Prichep,Consumer,99,10,3323.556,579.3113,9.354838709677422,3,5,4,12,Loyal Customers
+AR-10345,Alex Russell,Corporate,112,4,1055.694,-221.0544,26.0,2,1,2,5,Hibernating / Low-Engagement
+AR-10405,Allen Rosenblatt,Corporate,126,5,2236.128,-98.7646,10.0,2,2,3,7,Hibernating / Low-Engagement
+AR-10510,Andrew Roberts,Consumer,15,5,264.86400000000003,43.6695,21.428571428571423,5,2,1,8,Recent / Potential
+AR-10540,Andy Reiter,Consumer,7,6,6608.448,2884.6208,6.666666666666668,5,3,5,13,Loyal Customers
+AR-10570,Anemone Ratner,Consumer,536,1,88.15,32.633,0.0,1,1,1,3,Hibernating / Low-Engagement
+AR-10825,Anthony Rawles,Corporate,59,8,4523.336,494.83519999999993,7.692307692307692,3,4,5,12,Loyal Customers
+AS-10045,Aaron Smayling,Corporate,89,7,3050.692,-253.57459999999998,35.50000000000001,3,3,4,10,Loyal Customers
+AS-10090,Adam Shillingsburg,Consumer,29,9,3255.31,64.53739999999998,18.0,4,5,4,13,Champions
+AS-10135,Adrian Shami,Home Office,42,2,58.82,21.8496,6.666666666666667,4,1,1,6,Recent / Potential
+AS-10225,Alan Schoenberger,Corporate,23,5,4260.784,719.7751000000001,6.153846153846154,5,2,4,11,Recent / Potential
+AS-10240,Alan Shonely,Consumer,193,7,584.6080000000001,33.715799999999994,26.923076923076927,2,3,1,6,At Risk
+AS-10285,Alejandro Savely,Corporate,20,6,3214.236,354.62760000000003,22.5,5,3,4,12,Loyal Customers
+AS-10630,Ann Steele,Home Office,93,7,833.398,136.49190000000002,18.333333333333336,3,3,1,7,Loyal Customers
+AT-10435,Alyssa Tate,Home Office,22,6,1171.814,100.87680000000002,20.0,5,3,2,10,Loyal Customers
+AT-10735,Annie Thurman,Consumer,14,10,3831.864,974.107,8.75,5,5,4,14,Champions
+AW-10840,Anthony Witt,Consumer,21,4,649.376,65.77250000000001,20.0,5,1,1,7,Recent / Potential
+AW-10930,Arthur Wiediger,Home Office,47,7,2852.968,-104.5486,30.625000000000004,4,3,4,11,Loyal Customers
+AY-10555,Andy Yotov,Corporate,15,4,497.014,103.3499,10.0,5,1,1,7,Recent / Potential
+AZ-10750,Annie Zypern,Consumer,161,6,1622.0179999999998,154.9503,12.5,2,3,2,7,At Risk
+BB-10990,Barry Blumstein,Corporate,106,5,744.3399999999999,11.583900000000007,20.0,2,2,1,5,Hibernating / Low-Engagement
+BB-11545,Brenda Bowman,Corporate,29,9,6765.728,1015.0749999999999,19.5,4,5,5,14,Champions
+BC-11125,Becky Castell,Home Office,203,9,2933.676,251.5974,11.11111111111111,2,5,4,11,At Risk
+BD-11320,Bill Donatelli,Consumer,34,12,5718.521,1094.5037,7.894736842105263,4,5,5,14,Champions
+BD-11500,Bradley Drucker,Consumer,36,6,4411.2429999999995,1142.1225,13.499999999999998,4,3,5,12,Loyal Customers
+BD-11560,Brendan Dodson,Home Office,279,2,320.54,116.714,0.0,1,1,1,3,Hibernating / Low-Engagement
+BD-11605,Brian Dahlen,Consumer,98,7,3288.471,634.8463,7.249999999999999,3,3,4,10,Loyal Customers
+BD-11620,Brian DeCherney,Consumer,70,6,1538.11,206.75689999999997,17.5,3,3,2,8,Loyal Customers
+BD-11635,Brian Derr,Consumer,10,3,582.646,141.53400000000002,10.0,5,1,1,7,Recent / Potential
+BD-11725,Bruce Degenhardt,Consumer,94,6,1526.5,333.9791,2.0,3,3,2,8,Loyal Customers
+BD-11770,Bryan Davis,Consumer,329,6,658.466,141.265,12.0,1,3,1,5,At Risk
+BE-11335,Bill Eplett,Home Office,120,5,4204.676,1487.7739000000001,2.2222222222222223,2,2,4,8,Hibernating / Low-Engagement
+BE-11410,Bobby Elias,Consumer,99,5,2261.438,755.9150999999999,16.0,3,2,3,8,Hibernating / Low-Engagement
+BE-11455,Brad Eason,Home Office,255,6,1727.652,139.20080000000002,14.615384615384613,1,3,2,6,At Risk
+BF-10975,Barbara Fisher,Corporate,92,7,599.798,227.4384,14.615384615384613,3,3,1,7,Loyal Customers
+BF-11005,Barry Franz,Home Office,40,4,1333.88,-291.38109999999995,18.000000000000004,4,1,2,7,Recent / Potential
+BF-11020,Barry Französisch,Corporate,75,8,2888.506,302.02,25.71428571428572,3,4,4,11,Loyal Customers
+BF-11080,Bart Folk,Consumer,26,3,272.95,110.9272,0.0,5,1,1,7,Recent / Potential
+BF-11170,Ben Ferrer,Home Office,17,11,5907.972,1538.2127,12.222222222222221,5,5,5,15,Champions
+BF-11215,Benjamin Farhat,Home Office,66,4,1585.162,523.2133,5.0,3,1,2,6,Hibernating / Low-Engagement
+BF-11275,Beth Fritzler,Corporate,58,3,791.9899999999999,25.870199999999997,15.000000000000002,3,1,1,5,Hibernating / Low-Engagement
+BG-11035,Barry Gonzalez,Consumer,29,8,2798.948,-711.4274,19.166666666666668,4,4,4,12,Champions
+BG-11695,Brooke Gillingham,Corporate,37,6,1874.172,107.5715,13.750000000000002,4,3,3,10,Loyal Customers
+BG-11740,Bruce Geld,Consumer,58,6,1006.356,119.34790000000001,14.285714285714285,3,3,2,8,Loyal Customers
+BH-11710,Brosina Hoffman,Consumer,24,8,6255.351,802.7898,18.333333333333336,5,4,5,14,Champions
+BK-11260,Berenike Kampe,Consumer,78,6,659.1379999999999,-63.764399999999995,20.625,3,3,1,7,Loyal Customers
+BM-11140,Becky Martin,Consumer,309,4,11789.63,-1659.9580999999998,16.875,1,1,5,7,Hibernating / Low-Engagement
+BM-11575,Brendan Murry,Corporate,101,6,808.162,95.58160000000001,18.0,3,3,1,7,Loyal Customers
+BM-11650,Brian Moss,Corporate,34,11,7294.185,2199.2781,8.448275862068966,4,5,5,14,Champions
+BM-11785,Bryan Mills,Consumer,219,10,1338.842,137.7439,25.000000000000007,2,5,2,9,At Risk
+BN-11470,Brad Norvell,Corporate,25,4,265.296,36.6131,16.666666666666664,5,1,1,7,Recent / Potential
+BN-11515,Bradley Nguyen,Consumer,10,5,1459.344,340.7054,2.3529411764705883,5,2,2,9,Recent / Potential
+BO-11350,Bill Overfelt,Corporate,138,5,2682.728,278.77700000000004,23.333333333333336,2,2,3,7,Hibernating / Low-Engagement
+BO-11425,Bobby Odegard,Consumer,76,2,130.83,59.4522,0.0,3,1,1,5,Hibernating / Low-Engagement
+BP-11050,Barry Pond,Corporate,84,5,983.42,209.78300000000002,14.285714285714285,3,2,2,7,Hibernating / Low-Engagement
+BP-11095,Bart Pistole,Corporate,18,12,2442.044,433.9751,16.5,5,5,3,13,Loyal Customers
+BP-11155,Becky Pak,Consumer,90,6,1697.8609999999999,647.3847000000001,8.18181818181818,3,3,2,8,Loyal Customers
+BP-11185,Ben Peterman,Corporate,2,9,3675.861,363.5991,19.444444444444446,5,5,4,14,Champions
+BP-11230,Benjamin Patterson,Consumer,40,5,1181.49,-197.2695,6.666666666666667,4,2,2,8,Recent / Potential
+BP-11290,Beth Paige,Consumer,13,7,2475.157,-319.0637,30.0,5,3,3,11,Loyal Customers
+BS-11365,Bill Shonely,Corporate,560,5,10501.653,2616.0643999999998,1.1111111111111112,1,2,5,8,Hibernating / Low-Engagement
+BS-11380,Bill Stewart,Corporate,29,5,3887.834,-17.532200000000024,27.692307692307693,4,2,4,10,Recent / Potential
+BS-11590,Brendan Sweed,Corporate,36,6,2454.928,381.7807,30.0,4,3,3,10,Loyal Customers
+BS-11665,Brian Stugart,Consumer,584,3,3288.1099999999997,238.73680000000002,18.181818181818183,1,1,4,6,Hibernating / Low-Engagement
+BS-11755,Bruce Stewart,Consumer,2,7,2562.382,-113.29840000000003,13.214285714285715,5,3,3,11,Loyal Customers
+BS-11800,Bryan Spruell,Home Office,266,2,949.4300000000001,194.0516,0.0,1,1,1,3,Hibernating / Low-Engagement
+BT-11305,Beth Thompson,Home Office,338,5,2567.656,417.5918,4.444444444444445,1,2,3,6,Hibernating / Low-Engagement
+BT-11395,Bill Tyler,Corporate,303,6,2186.6130000000003,257.9163,14.999999999999996,1,3,3,7,At Risk
+BT-11440,Bobby Trafton,Consumer,562,4,603.876,-77.5256,15.714285714285712,1,1,1,3,Hibernating / Low-Engagement
+BT-11485,Brad Thomas,Home Office,661,2,415.19599999999997,126.8694,6.666666666666667,1,1,1,3,Hibernating / Low-Engagement
+BT-11530,Bradley Talbott,Home Office,92,5,2684.4919999999997,409.4983,10.0,3,2,3,8,Hibernating / Low-Engagement
+BT-11680,Brian Thompson,Consumer,21,7,3196.752,447.74839999999995,6.999999999999999,5,3,4,12,Loyal Customers
+BV-11245,Benjamin Venier,Corporate,336,5,1523.2730000000001,315.2214,9.285714285714285,1,2,2,5,Hibernating / Low-Engagement
+BW-11065,Barry Weirich,Consumer,213,3,385.516,-58.28659999999999,13.333333333333334,2,1,1,4,Hibernating / Low-Engagement
+BW-11110,Bart Watters,Corporate,122,8,4750.358,921.2574,14.117647058823533,2,4,5,11,At Risk
+BW-11200,Ben Wallace,Consumer,204,6,1738.406,246.9973,15.0,2,3,2,7,At Risk
+CA-11965,Carol Adams,Corporate,97,6,3789.7228,1143.3817,11.200000000000001,3,3,4,10,Loyal Customers
+CA-12055,Cathy Armstrong,Home Office,403,5,1679.7240000000002,211.2559,30.000000000000004,1,2,2,5,Hibernating / Low-Engagement
+CA-12265,Christina Anderson,Consumer,57,9,2648.2872,279.6183,18.941176470588232,3,5,3,11,Loyal Customers
+CA-12310,Christine Abelman,Corporate,14,4,1421.954,246.02179999999998,11.818181818181817,5,1,2,8,Recent / Potential
+CA-12775,Cynthia Arntzen,Consumer,121,7,3041.566,204.48950000000002,18.823529411764707,2,3,4,9,At Risk
+CB-12025,Cassandra Brandow,Consumer,48,10,6076.139,150.2089,16.346153846153847,4,5,5,14,Champions
+CB-12415,Christy Brittain,Consumer,27,8,1949.2,272.3883,33.33333333333333,5,4,3,12,Loyal Customers
+CB-12535,Claudia Bergmann,Corporate,198,8,4246.4555,1049.5601,5.0,2,4,4,10,At Risk
+CC-12100,Chad Cunningham,Home Office,459,6,1770.945,208.5912,21.53846153846154,1,3,3,7,At Risk
+CC-12145,Charles Crestani,Consumer,107,7,2471.65,392.2825,8.18181818181818,2,3,3,8,At Risk
+CC-12220,Chris Cortes,Consumer,21,12,3913.418,393.9618,11.81818181818182,5,5,4,14,Champions
+CC-12370,Christopher Conant,Consumer,44,5,12129.072000000002,2177.0493,28.181818181818187,4,2,5,11,Recent / Potential
+CC-12430,Chuck Clark,Home Office,1,10,2870.05,424.6583,5.7894736842105265,5,5,4,14,Champions
+CC-12475,Cindy Chapman,Consumer,40,9,1659.438,154.851,16.153846153846153,4,5,2,11,Loyal Customers
+CC-12550,Clay Cheatham,Consumer,28,3,113.832,33.870599999999996,15.000000000000002,4,1,1,6,Recent / Potential
+CC-12610,Corey Catlett,Corporate,35,7,2540.631,331.434,27.500000000000007,4,3,3,10,Loyal Customers
+CC-12670,Craig Carreira,Consumer,30,7,2269.7015,187.8399,16.78571428571429,4,3,3,10,Loyal Customers
+CC-12685,Craig Carroll,Consumer,800,4,2854.1150000000002,850.1591,25.0,1,1,4,6,Hibernating / Low-Engagement
+CD-11920,Carlos Daly,Consumer,41,5,2033.968,426.661,4.444444444444445,4,2,3,9,Recent / Potential
+CD-11980,Carol Darley,Consumer,55,3,639.766,-206.7172,43.33333333333334,3,1,1,5,Hibernating / Low-Engagement
+CD-12280,Christina DeMoss,Consumer,43,2,1205.584,233.0274,8.461538461538462,4,1,2,7,Recent / Potential
+CD-12790,Cynthia Delaney,Home Office,401,5,1860.732,403.8422,2.666666666666667,1,2,3,6,Hibernating / Low-Engagement
+CG-12040,Catherine Glotzbach,Home Office,50,6,904.4680000000001,86.5106,18.888888888888886,4,3,1,8,Loyal Customers
+CG-12520,Claire Gute,Consumer,340,3,1148.7800000000002,169.93439999999998,20.0,1,1,2,4,Hibernating / Low-Engagement
+CH-12070,Cathy Hwang,Home Office,692,3,1537.236,195.15109999999999,15.000000000000002,1,1,2,4,Hibernating / Low-Engagement
+CJ-11875,Carl Jackson,Corporate,367,1,16.52,1.652,20.0,1,1,1,3,Hibernating / Low-Engagement
+CJ-12010,Caroline Jumper,Consumer,190,8,11164.974,858.7414,18.849999999999994,2,4,5,11,At Risk
+CK-12205,Chloris Kastensmidt,Consumer,40,13,3154.855,141.2831,23.4375,4,5,4,13,Champions
+CK-12325,Christine Kargatis,Home Office,121,5,2945.321,261.22090000000003,18.333333333333336,2,2,4,8,Hibernating / Low-Engagement
+CK-12595,Clytie Kelty,Consumer,44,11,2372.75,497.70980000000003,18.400000000000002,4,5,3,12,Loyal Customers
+CK-12760,Cyma Kinney,Corporate,83,9,1582.109,-338.4311,15.0,3,5,2,10,Loyal Customers
+CL-11890,Carl Ludwig,Consumer,107,4,1262.0140000000001,328.0847,5.714285714285714,2,1,2,5,Hibernating / Low-Engagement
+CL-12565,Clay Ludtke,Consumer,285,12,10880.546,1933.7830999999999,11.428571428571432,1,5,5,11,At Risk
+CL-12700,Craig Leslie,Home Office,106,5,2353.586,229.00990000000002,18.75,2,2,3,7,Hibernating / Low-Engagement
+CM-11815,Candace McMahon,Corporate,132,6,1673.888,214.463,12.0,2,3,2,7,At Risk
+CM-11935,Carlos Meador,Consumer,709,2,565.392,-43.732400000000005,20.0,1,1,1,3,Hibernating / Low-Engagement
+CM-12115,Chad McGuire,Consumer,9,4,1661.6100000000001,409.0679,2.857142857142857,5,1,2,8,Recent / Potential
+CM-12160,Charles McCrossin,Consumer,27,6,2533.314,-394.3686,24.285714285714285,5,3,3,11,Loyal Customers
+CM-12190,Charlotte Melton,Consumer,9,6,1475.144,91.2033,7.142857142857142,5,3,2,10,Loyal Customers
+CM-12235,Chris McAfee,Consumer,387,5,2305.712,365.0387,7.500000000000001,1,2,3,6,Hibernating / Low-Engagement
+CM-12385,Christopher Martinez,Consumer,38,4,8954.019999999999,3899.8903999999998,12.0,4,1,5,10,Recent / Potential
+CM-12445,Chuck Magee,Consumer,438,3,287.99,64.4296,7.777777777777778,1,1,1,3,Hibernating / Low-Engagement
+CM-12655,Corinna Mitchell,Home Office,28,6,6339.5576,1572.4585,7.199999999999999,4,3,5,12,Loyal Customers
+CM-12715,Craig Molinari,Corporate,1036,4,3984.4524,176.3108,30.92307692307692,1,1,4,6,Hibernating / Low-Engagement
+CP-12085,Cathy Prescott,Corporate,83,8,5402.254,427.0258,14.285714285714285,3,4,5,12,Loyal Customers
+CP-12340,Christine Phan,Corporate,161,8,5888.275,-1850.3029000000001,21.333333333333336,2,4,5,11,At Risk
+CR-12580,Clay Rozendal,Home Office,58,4,2148.852,74.40129999999999,13.333333333333334,3,1,3,7,Hibernating / Low-Engagement
+CR-12625,Corey Roper,Home Office,472,3,475.9,144.7594,0.0,1,1,1,3,Hibernating / Low-Engagement
+CR-12730,Craig Reiter,Consumer,79,4,1600.55,306.9176,26.666666666666668,3,1,2,6,Hibernating / Low-Engagement
+CR-12820,Cyra Reiten,Home Office,86,3,1397.8724,83.27029999999999,13.142857142857142,3,1,2,6,Hibernating / Low-Engagement
+CS-11845,Cari Sayre,Corporate,92,5,1278.954,185.3776,27.500000000000004,3,2,2,7,Hibernating / Low-Engagement
+CS-11860,Cari Schnelling,Consumer,163,6,537.632,105.8275,22.857142857142858,2,3,1,6,At Risk
+CS-11950,Carlos Soltero,Consumer,26,11,3036.547,-126.4223,26.36363636363636,5,5,4,14,Champions
+CS-12130,Chad Sievert,Consumer,491,4,884.64,143.8339,11.428571428571429,1,1,1,3,Hibernating / Low-Engagement
+CS-12175,Charles Sheldon,Corporate,233,5,844.4580000000001,113.1405,16.25,1,2,1,4,Hibernating / Low-Engagement
+CS-12250,Chris Selesnick,Corporate,27,12,2754.216,738.3626,5.714285714285714,5,5,4,14,Champions
+CS-12355,Christine Sundaresam,Consumer,7,11,3202.1620000000003,831.9432,8.18181818181818,5,5,4,14,Champions
+CS-12400,Christopher Schild,Home Office,3,9,3651.8585000000003,-342.80330000000004,21.428571428571427,5,5,4,14,Champions
+CS-12460,Chuck Sachs,Consumer,28,2,550.644,156.2593,6.666666666666667,4,1,1,6,Recent / Potential
+CS-12490,Cindy Schnelling,Corporate,426,4,1077.2285,-302.8761,25.0,1,1,2,4,Hibernating / Low-Engagement
+CS-12505,Cindy Stewart,Consumer,59,6,5690.054999999999,-6626.389499999999,20.0,3,3,5,11,Loyal Customers
+CT-11995,Carol Triggs,Consumer,97,8,3241.898,161.22629999999995,16.11111111111111,3,4,4,11,Loyal Customers
+CV-12295,Christina VanderZanden,Consumer,255,5,2830.6279999999997,493.0861,7.6923076923076925,1,2,4,7,Hibernating / Low-Engagement
+CV-12805,Cynthia Voltz,Corporate,6,9,2370.3136,98.99749999999999,24.31578947368421,5,5,3,13,Loyal Customers
+CW-11905,Carl Weiss,Home Office,23,6,1136.592,370.8298,9.090909090909092,5,3,2,10,Loyal Customers
+CY-12745,Craig Yedwab,Corporate,61,8,2900.026,60.64670000000001,20.0,3,4,4,11,Loyal Customers
+Co-12640,Corey-Lock,Consumer,551,5,1300.076,205.62820000000002,17.5,1,2,2,5,Hibernating / Low-Engagement
+DA-13450,Dianna Arnett,Home Office,354,4,156.76,56.7904,12.5,1,1,1,3,Hibernating / Low-Engagement
+DB-12910,Daniel Byrd,Home Office,22,8,2171.599,431.3748,15.416666666666664,5,4,3,12,Loyal Customers
+DB-12970,Darren Budd,Corporate,242,5,2839.2272,213.00289999999998,16.571428571428573,1,2,4,7,Hibernating / Low-Engagement
+DB-13060,Dave Brooks,Consumer,17,7,4531.646,473.0272,18.46153846153846,5,3,5,13,Loyal Customers
+DB-13120,David Bremer,Corporate,49,7,2973.094,-1421.7692,14.285714285714285,4,3,4,11,Loyal Customers
+DB-13210,Dean Braden,Consumer,10,10,2332.577,169.9679,18.571428571428573,5,5,3,13,Loyal Customers
+DB-13270,Deborah Brumfield,Home Office,54,8,4655.897,841.8263999999999,20.76923076923077,4,4,5,13,Champions
+DB-13360,Dennis Bolton,Home Office,265,5,1081.466,291.0085,8.333333333333332,1,2,2,5,Hibernating / Low-Engagement
+DB-13405,Denny Blanton,Consumer,188,4,1711.692,438.9092,2.857142857142857,2,1,2,5,Hibernating / Low-Engagement
+DB-13555,Dorothy Badders,Corporate,108,7,3908.8028,109.32700000000001,15.142857142857144,2,3,4,9,At Risk
+DB-13615,Doug Bickford,Consumer,34,7,1989.05,438.80119999999994,14.545454545454547,4,3,3,10,Loyal Customers
+DB-13660,Duane Benoit,Consumer,13,7,1155.202,177.67350000000002,16.0,5,3,2,10,Loyal Customers
+DC-12850,Dan Campbell,Consumer,38,9,3336.168,-1441.6312999999998,21.111111111111114,4,5,4,13,Champions
+DC-13285,Debra Catini,Consumer,24,5,1174.618,132.06820000000002,7.8571428571428585,5,2,2,9,Recent / Potential
+DD-13570,Dorothy Dickinson,Consumer,42,6,269.542,36.4344,24.444444444444446,4,3,1,8,Loyal Customers
+DE-13255,Deanra Eno,Home Office,720,5,2550.874,464.47139999999996,11.11111111111111,1,2,3,6,Hibernating / Low-Engagement
+DF-13135,David Flashing,Consumer,701,3,2390.534,-259.3097,28.33333333333334,1,1,3,5,Hibernating / Low-Engagement
+DG-13300,Deirdre Greer,Corporate,33,5,3195.818,562.7761,10.0,4,2,4,10,Recent / Potential
+DH-13075,Dave Hallsten,Corporate,278,6,4932.872,1193.7404,7.826086956521738,1,3,5,9,At Risk
+DH-13675,Duane Huffman,Home Office,777,4,1043.096,116.667,12.272727272727273,1,1,2,4,Hibernating / Low-Engagement
+DJ-13420,Denny Joy,Corporate,639,4,2012.52,483.03499999999997,0.0,1,1,3,5,Hibernating / Low-Engagement
+DJ-13510,Don Jones,Corporate,49,8,2501.6879999999996,345.2521,6.9230769230769225,4,4,3,11,Loyal Customers
+DJ-13630,Doug Jacobs,Consumer,13,3,3356.398,731.5644,6.25,5,1,4,10,Recent / Potential
+DK-12835,Damala Kotsonis,Corporate,22,12,3256.48,881.1228000000001,17.777777777777782,5,5,4,14,Champions
+DK-12895,Dana Kaydos,Consumer,46,5,4282.176,937.6496,8.0,4,2,4,10,Recent / Potential
+DK-12985,Darren Koutras,Consumer,8,5,1687.04,-107.35379999999998,16.25,5,2,2,9,Recent / Potential
+DK-13090,Dave Kipp,Consumer,43,7,2650.557,536.3935,13.846153846153845,4,3,3,10,Loyal Customers
+DK-13150,David Kendrick,Corporate,11,2,797.832,249.9447,12.000000000000002,5,1,1,7,Recent / Potential
+DK-13225,Dean Katz,Corporate,11,9,4802.394,209.89940000000004,19.47368421052632,5,5,5,15,Champions
+DK-13375,Dennis Kane,Consumer,20,8,3318.486,377.0799,10.869565217391306,5,4,4,13,Champions
+DL-12865,Dan Lawera,Consumer,101,8,1503.112,322.2449,15.0,3,4,2,9,Loyal Customers
+DL-12925,Daniel Lacy,Consumer,58,6,3272.2,4.213200000000029,3.571428571428571,3,3,4,10,Loyal Customers
+DL-13315,Delfina Latchford,Consumer,23,8,1458.258,288.8732,18.235294117647058,5,4,2,11,Loyal Customers
+DL-13330,Denise Leinenbach,Consumer,58,4,585.02,222.6812,5.0,3,1,1,5,Hibernating / Low-Engagement
+DL-13495,Dionis Lloyd,Corporate,77,8,3539.322,-52.78799999999997,5.000000000000001,3,4,4,11,Loyal Customers
+DM-12955,Dario Medina,Corporate,115,7,1322.034,108.7583,16.666666666666664,2,3,2,7,At Risk
+DM-13015,Darrin Martin,Consumer,58,7,6345.103,1677.3931,23.000000000000004,3,3,5,11,Loyal Customers
+DM-13345,Denise Monton,Corporate,23,8,4074.4719999999998,1319.0586,10.0,5,4,4,13,Champions
+DM-13525,Don Miller,Corporate,483,3,1376.792,199.7688,17.0,1,1,2,4,Hibernating / Low-Engagement
+DN-13690,Duane Noonan,Consumer,218,7,2139.79,540.5405000000001,1.8181818181818183,2,3,3,8,At Risk
+DO-13435,Denny Ordway,Consumer,134,9,1300.0315,-38.90860000000001,15.769230769230768,2,5,2,9,At Risk
+DO-13645,Doug O'Connell,Consumer,27,7,1267.316,294.0676,9.090909090909092,5,3,2,10,Loyal Customers
+DP-13000,Darren Powers,Consumer,127,9,1050.636,241.4524,21.176470588235293,2,5,2,9,At Risk
+DP-13105,Dave Poirier,Corporate,7,8,2215.002,563.1761,11.428571428571429,5,4,3,12,Loyal Customers
+DP-13165,David Philippe,Consumer,813,2,1058.616,-40.93759999999999,15.000000000000002,1,1,2,4,Hibernating / Low-Engagement
+DP-13390,Dennis Pardue,Home Office,360,9,5480.723999999999,1571.8318,18.571428571428577,1,5,5,11,At Risk
+DR-12880,Dan Reichenbach,Corporate,4,9,6528.034000000001,1641.8613,13.333333333333334,5,5,5,15,Champions
+DR-12940,Daniel Raglin,Home Office,51,8,8350.868,2869.0759999999996,15.384615384615383,4,4,5,13,Champions
+DS-13030,Darrin Sayre,Home Office,94,4,1762.213,193.3319,13.94736842105263,3,1,3,7,Hibernating / Low-Engagement
+DS-13180,David Smith,Corporate,24,9,2881.8128,163.6993,15.350000000000003,5,5,4,14,Champions
+DV-13045,Darrin Van Huff,Corporate,20,5,1119.483,-427.184,17.22222222222222,5,2,2,9,Recent / Potential
+DV-13465,Dianna Vittorini,Consumer,30,6,3341.587,353.2127,11.333333333333332,4,3,4,11,Loyal Customers
+DW-13195,David Wiener,Corporate,70,6,1080.751,-86.87379999999999,24.444444444444446,3,3,2,8,Loyal Customers
+DW-13480,Dianna Wilson,Home Office,218,5,5271.628,1348.7556,3.6363636363636367,2,2,5,9,Hibernating / Low-Engagement
+DW-13540,Don Weiss,Consumer,99,5,344.08,69.6672,17.777777777777775,3,2,1,6,Hibernating / Low-Engagement
+DW-13585,Dorothy Wardle,Corporate,243,7,1204.854,-266.8966,17.0,1,3,2,6,At Risk
+Dl-13600,Dorris liebe,Corporate,120,5,755.602,175.2388,21.666666666666668,2,2,1,5,Hibernating / Low-Engagement
+Dp-13240,Dean percer,Home Office,85,11,7198.7609999999995,333.36479999999995,18.620689655172416,3,5,5,13,Loyal Customers
+EA-14035,Erin Ashbrook,Corporate,153,13,2846.705,-52.74059999999998,30.0,2,5,4,11,At Risk
+EB-13705,Ed Braxton,Corporate,49,9,3644.978,13.621500000000005,25.833333333333336,4,5,4,13,Champions
+EB-13750,Edward Becker,Corporate,36,10,3236.314,-80.28599999999999,14.500000000000002,4,5,4,13,Champions
+EB-13840,Ellis Ballard,Corporate,91,5,4358.128,656.1988,12.5,3,2,5,10,Hibernating / Low-Engagement
+EB-13870,Emily Burns,Consumer,101,10,2767.219,261.5315,29.090909090909093,3,5,4,12,Loyal Customers
+EB-13930,Eric Barreto,Consumer,162,5,944.6000000000001,0.6042000000000058,17.142857142857142,2,2,1,5,Hibernating / Low-Engagement
+EB-13975,Erica Bern,Corporate,1,4,1643.255,162.8781,28.333333333333332,5,1,2,8,Recent / Potential
+EB-14110,Eugene Barchas,Consumer,114,6,3071.126,184.7656,20.90909090909091,2,3,4,9,At Risk
+EB-14170,Evan Bailliet,Consumer,83,6,1186.326,282.1701,22.857142857142858,3,3,2,8,Loyal Customers
+EC-14050,Erin Creighton,Consumer,54,5,461.914,96.4256,10.0,4,2,1,7,Recent / Potential
+ED-13885,Emily Ducich,Home Office,136,8,3484.92,670.4435000000001,21.428571428571434,2,4,4,10,At Risk
+EG-13900,Emily Grady,Consumer,23,5,1832.02,104.2656,20.0,5,2,3,10,Recent / Potential
+EH-13765,Edward Hooks,Corporate,136,12,10310.880000000001,1393.5154,7.187500000000001,2,5,5,12,At Risk
+EH-13945,Eric Hoffmann,Consumer,218,8,684.1709999999999,53.53980000000001,29.411764705882355,2,4,1,7,At Risk
+EH-13990,Erica Hackney,Consumer,407,6,825.9499999999999,150.3759,6.25,1,3,1,5,At Risk
+EH-14005,Erica Hernandez,Home Office,3,7,1219.53,-94.14079999999997,17.272727272727273,5,3,2,10,Loyal Customers
+EH-14125,Eugene Hildebrand,Home Office,153,10,3082.653,96.27019999999999,20.555555555555557,2,5,4,11,At Risk
+EH-14185,Evan Henry,Consumer,106,6,923.884,242.1107,28.749999999999996,2,3,1,6,At Risk
+EJ-13720,Ed Jacobs,Consumer,303,4,2162.174,387.0176,17.5,1,1,3,5,Hibernating / Low-Engagement
+EJ-14155,Eva Jacobs,Consumer,58,5,2656.691,451.87550000000005,6.25,3,2,3,8,Hibernating / Low-Engagement
+EK-13795,Eileen Kiefer,Home Office,45,4,1303.478,97.10659999999999,8.75,4,1,2,7,Recent / Potential
+EL-13735,Ed Ludwig,Home Office,78,2,124.28,27.1154,0.0,3,1,1,5,Hibernating / Low-Engagement
+EM-13810,Eleni McCrary,Corporate,133,5,2567.0099999999998,-133.8275,14.285714285714285,2,2,3,7,Hibernating / Low-Engagement
+EM-13825,Elizabeth Moffitt,Corporate,56,8,2339.598,682.5541999999999,6.25,3,4,3,10,Loyal Customers
+EM-13960,Eric Murdock,Consumer,152,5,933.704,102.29599999999999,23.333333333333332,2,2,1,5,Hibernating / Low-Engagement
+EM-14065,Erin Mull,Consumer,48,4,228.99,40.15459999999999,25.0,4,1,1,6,Recent / Potential
+EM-14095,Eudokia Martin,Corporate,114,4,1041.0420000000001,240.2362,10.0,2,1,2,5,Hibernating / Low-Engagement
+EM-14140,Eugene Moren,Home Office,49,6,4588.436000000001,1319.3655,6.666666666666668,4,3,5,12,Loyal Customers
+EM-14200,Evan Minnotte,Home Office,159,3,366.822,21.7721,12.5,2,1,1,4,Hibernating / Low-Engagement
+EN-13780,Edward Nazzal,Consumer,288,4,2199.366,496.1131,4.444444444444445,1,1,3,5,Hibernating / Low-Engagement
+EP-13915,Emily Phan,Consumer,13,17,5478.0608,144.9578,19.74193548387097,5,5,5,15,Champions
+ER-13855,Elpida Rittenbach,Corporate,423,3,1245.788,-295.7398,20.0,1,1,2,4,Hibernating / Low-Engagement
+ES-14020,Erica Smith,Consumer,41,5,3510.4579999999996,1003.2935,12.5,4,2,4,10,Recent / Potential
+ES-14080,Erin Smith,Corporate,29,9,4657.924,246.6661,26.0,4,5,5,14,Champions
+FA-14230,Frank Atkinson,Corporate,98,7,2984.054,520.5229,25.882352941176467,3,3,4,10,Loyal Customers
+FC-14245,Frank Carlisle,Home Office,71,7,3418.742,1217.1662000000001,13.571428571428571,3,3,4,10,Loyal Customers
+FC-14335,Fred Chung,Corporate,185,7,3889.366,714.2926,16.0,2,3,4,9,At Risk
+FG-14260,Frank Gastineau,Home Office,35,7,1383.144,394.73969999999997,11.818181818181818,4,3,2,9,Loyal Customers
+FH-14275,Frank Hawley,Corporate,38,10,4256.272,1073.2676,12.857142857142861,4,5,4,13,Champions
+FH-14350,Fred Harton,Consumer,213,4,2271.284,706.289,10.714285714285714,2,1,3,6,Hibernating / Low-Engagement
+FH-14365,Fred Hopkins,Corporate,6,8,6987.196,2050.2826,13.846153846153847,5,4,5,14,Champions
+FM-14215,Filia McAdams,Corporate,8,10,2456.638,249.6808,9.333333333333332,5,5,3,13,Loyal Customers
+FM-14290,Frank Merwin,Home Office,37,9,3736.198,198.10949999999997,18.0,4,5,4,13,Champions
+FM-14380,Fred McMath,Consumer,146,9,2523.266,191.4898,15.714285714285717,2,5,3,10,At Risk
+FO-14305,Frank Olsen,Consumer,39,10,2678.438,215.59689999999998,22.000000000000007,4,5,3,12,Loyal Customers
+FP-14320,Frank Preis,Consumer,24,8,4046.746,406.44730000000004,13.571428571428573,5,4,4,13,Champions
+FW-14395,Fred Wasserman,Corporate,364,3,79.75,23.491300000000003,0.0,1,1,1,3,Hibernating / Low-Engagement
+GA-14515,George Ashbrook,Consumer,150,8,3919.7760000000003,840.899,6.428571428571428,2,4,4,10,At Risk
+GA-14725,Guy Armstrong,Consumer,6,11,1398.382,136.70790000000002,17.954545454545457,5,5,2,12,Loyal Customers
+GB-14530,George Bell,Corporate,63,11,1568.44,7.837100000000003,17.0,3,5,2,10,Loyal Customers
+GB-14575,Giulietta Baptist,Consumer,14,5,4716.288,1135.8393,3.7500000000000004,5,2,5,12,Recent / Potential
+GD-14590,Giulietta Dortch,Corporate,6,4,1888.07,230.93729999999996,13.333333333333334,5,1,3,9,Recent / Potential
+GG-14650,Greg Guthrie,Corporate,44,9,2224.0,12.698500000000008,15.0,4,5,3,12,Loyal Customers
+GH-14410,Gary Hansen,Home Office,76,9,2819.4669999999996,-576.8335,27.058823529411764,3,5,4,12,Loyal Customers
+GH-14425,Gary Hwang,Consumer,51,4,4172.8460000000005,1176.4181,19.0,4,1,4,9,Recent / Potential
+GH-14485,Gene Hale,Corporate,389,2,1361.2440000000001,-95.4498,46.666666666666664,1,1,2,4,Hibernating / Low-Engagement
+GH-14665,Greg Hansen,Consumer,3,2,146.94080000000002,-5.810200000000001,24.0,5,1,1,7,Recent / Potential
+GK-14620,Grace Kelly,Corporate,113,9,6497.27,1448.5525,15.714285714285712,2,5,5,12,At Risk
+GM-14440,Gary McGarr,Consumer,84,7,3582.8199999999997,347.266,11.818181818181817,3,3,4,10,Loyal Customers
+GM-14455,Gary Mitchum,Home Office,17,6,3078.624,793.2814000000001,16.666666666666664,5,3,4,12,Loyal Customers
+GM-14500,Gene McClure,Consumer,107,10,1255.682,441.3185,11.538461538461538,2,5,2,9,At Risk
+GM-14680,Greg Matthias,Consumer,153,6,3163.628,35.48649999999999,14.545454545454547,2,3,4,9,At Risk
+GM-14695,Greg Maxwell,Corporate,118,3,6049.966,188.7235,5.454545454545456,2,1,5,8,Hibernating / Low-Engagement
+GP-14740,Guy Phonely,Corporate,766,2,236.53,31.837600000000002,13.999999999999998,1,1,1,3,Hibernating / Low-Engagement
+GR-14560,Georgia Rosenberg,Corporate,1136,2,1284.38,359.83320000000003,0.0,1,1,2,4,Hibernating / Low-Engagement
+GT-14635,Grant Thornton,Corporate,57,3,9351.212,-4108.6589,24.999999999999996,3,1,5,9,Hibernating / Low-Engagement
+GT-14710,Greg Tran,Consumer,37,11,11820.119999999999,2163.4269,10.0,4,5,5,14,Champions
+GT-14755,Guy Thornton,Consumer,35,4,226.436,-6.139200000000002,20.0,4,1,1,6,Recent / Potential
+GW-14605,Giulietta Weimer,Consumer,29,7,2189.019,-268.54229999999995,15.555555555555555,4,3,3,10,Loyal Customers
+GZ-14470,Gary Zandusky,Consumer,8,9,4355.150000000001,1087.7539,7.8571428571428585,5,5,5,15,Champions
+GZ-14545,George Zrebassa,Corporate,158,4,2454.6220000000003,828.661,4.0,2,1,3,6,Hibernating / Low-Engagement
+HA-14905,Helen Abelman,Consumer,70,7,2163.3,270.8574,23.0,3,3,3,9,Loyal Customers
+HA-14920,Helen Andreada,Consumer,21,8,2584.158,99.1445,20.000000000000004,5,4,3,12,Loyal Customers
+HD-14785,Harold Dahlen,Home Office,770,3,251.36,-135.87599999999998,29.999999999999993,1,1,1,3,Hibernating / Low-Engagement
+HE-14800,Harold Engle,Corporate,13,4,883.5319999999999,274.4028,1.8181818181818183,5,1,1,7,Recent / Potential
+HF-14995,Herbert Flentye,Consumer,22,7,2533.1639999999998,-13.876799999999989,13.157894736842108,5,4,3,12,Loyal Customers
+HG-14845,Harry Greene,Consumer,55,5,785.628,147.0032,19.0,3,2,1,6,Hibernating / Low-Engagement
+HG-14965,Henry Goldwyn,Corporate,24,12,3247.642,-2797.9635000000003,17.058823529411768,5,5,4,14,Champions
+HG-15025,Hunter Glantz,Consumer,7,7,3690.284,804.6113,17.272727272727273,5,4,4,13,Champions
+HH-15010,Hilary Holden,Corporate,73,2,218.668,86.7342,3.3333333333333335,3,1,1,5,Hibernating / Low-Engagement
+HJ-14875,Heather Jas,Home Office,127,5,358.1,98.6548,10.000000000000002,2,2,1,5,Hibernating / Low-Engagement
+HK-14890,Heather Kirkland,Corporate,152,8,4877.784,956.9451,21.333333333333336,2,4,5,11,At Risk
+HL-15040,Hunter Lopez,Consumer,44,6,12873.297999999999,5622.4292000000005,1.8181818181818183,4,3,5,12,Loyal Customers
+HM-14860,Harry Marie,Corporate,3,10,8236.7648,2437.9836,23.1,5,5,5,15,Champions
+HM-14980,Henry MacAllister,Consumer,248,4,736.276,117.2755,17.142857142857142,1,1,1,3,Hibernating / Low-Engagement
+HP-14815,Harold Pawlan,Home Office,31,7,1990.314,373.8637,30.0,4,4,3,11,Loyal Customers
+HR-14770,Hallie Redmond,Home Office,14,5,1299.288,185.5794,4.615384615384617,5,2,2,9,Recent / Potential
+HR-14830,Harold Ryan,Corporate,160,7,5248.787,1196.9504,10.0,2,4,5,11,At Risk
+HW-14935,Helen Wasserman,Corporate,118,8,9300.254,2164.1611,4.5,2,4,5,11,At Risk
+HZ-14950,Henia Zydlo,Consumer,36,5,886.52,-130.3879,20.0,4,2,1,7,Recent / Potential
+IG-15085,Ivan Gibson,Consumer,72,4,744.574,320.4982,2.857142857142857,3,1,1,5,Hibernating / Low-Engagement
+IL-15100,Ivan Liston,Consumer,143,7,5040.736,1121.937,7.142857142857142,2,4,5,11,At Risk
+IM-15055,Ionia McGrath,Consumer,411,3,2872.63,975.7701,10.0,1,1,4,6,Hibernating / Low-Engagement
+IM-15070,Irene Maddox,Consumer,392,7,4930.474,514.6527,16.666666666666668,1,4,5,10,At Risk
+JA-15970,Joseph Airdo,Consumer,93,8,6491.026,-819.4217000000001,21.25,3,4,5,12,Loyal Customers
+JB-15400,Jennifer Braxton,Corporate,8,10,1791.605,156.05319999999998,20.625,5,5,3,13,Loyal Customers
+JB-15925,Joni Blumstein,Consumer,738,3,900.552,-286.9808,29.999999999999993,1,1,1,3,Hibernating / Low-Engagement
+JB-16000,Joy Bell-,Consumer,44,7,644.1188,126.76490000000001,7.428571428571429,4,4,1,9,Loyal Customers
+JB-16045,Julia Barnett,Home Office,8,5,2518.115,201.51850000000002,18.888888888888893,5,2,3,10,Recent / Potential
+JC-15340,Jasper Cacioppo,Consumer,115,4,71.263,-0.35560000000000036,22.499999999999996,2,1,1,4,Hibernating / Low-Engagement
+JC-15385,Jenna Caffey,Consumer,176,1,1058.108,502.92440000000005,5.0,2,1,2,5,Hibernating / Low-Engagement
+JC-15775,John Castell,Consumer,159,9,2772.055,279.56919999999997,12.187500000000002,2,5,4,11,At Risk
+JC-16105,Julie Creighton,Corporate,58,5,858.576,201.5952,4.444444444444445,3,2,1,6,Hibernating / Low-Engagement
+JD-15790,John Dryer,Consumer,118,5,2152.352,-266.55249999999995,17.142857142857142,2,2,3,7,Hibernating / Low-Engagement
+JD-15895,Jonathan Doherty,Corporate,396,11,7610.8640000000005,1050.2667999999999,7.5,1,5,5,11,At Risk
+JD-16015,Joy Daniels,Consumer,113,6,385.43,26.7605,30.909090909090914,2,3,1,6,At Risk
+JD-16060,Julia Dunbar,Consumer,301,3,695.442,111.11410000000001,5.0,1,1,1,3,Hibernating / Low-Engagement
+JD-16150,Justin Deggeller,Corporate,42,8,8828.0305,1619.5199,5.588235294117648,4,4,5,13,Champions
+JE-15475,Jeremy Ellison,Consumer,194,6,1388.682,276.2197,18.46153846153846,2,3,2,7,At Risk
+JE-15610,Jim Epp,Corporate,49,7,7754.976,1623.4019,16.0,4,4,5,13,Champions
+JE-15715,Joe Elijah,Consumer,47,10,8697.842999999999,1262.2926,32.272727272727266,4,5,5,14,Champions
+JE-15745,Joel Eaton,Consumer,52,13,6760.8150000000005,221.79670000000002,14.56521739130435,4,5,5,14,Champions
+JE-16165,Justin Ellison,Corporate,21,3,2697.248,789.6476,2.857142857142857,5,1,3,9,Recent / Potential
+JF-15190,Jamie Frazer,Consumer,66,7,2279.5860000000002,575.1259,12.105263157894738,3,4,3,10,Loyal Customers
+JF-15295,Jason Fortune-,Consumer,226,5,955.124,97.28899999999999,11.428571428571429,1,2,1,4,Hibernating / Low-Engagement
+JF-15355,Jay Fein,Consumer,106,6,1911.844,330.199,7.500000000000001,2,3,3,8,At Risk
+JF-15415,Jennifer Ferguson,Consumer,3,6,2371.448,635.6376,7.142857142857142,5,3,3,11,Loyal Customers
+JF-15490,Jeremy Farry,Consumer,122,11,1082.918,-18.06730000000001,14.666666666666666,2,5,2,9,At Risk
+JF-15565,Jill Fjeld,Consumer,55,8,4198.332,1073.2088,17.5,3,4,4,11,Loyal Customers
+JG-15115,Jack Garza,Consumer,759,3,2358.676,684.1911,24.285714285714285,1,1,3,5,Hibernating / Low-Engagement
+JG-15160,James Galang,Consumer,2,11,6366.392,1415.6664,11.11111111111111,5,5,5,15,Champions
+JG-15310,Jason Gross,Corporate,3,6,2240.58,3.7976000000000063,25.454545454545453,5,3,3,11,Loyal Customers
+JG-15805,John Grady,Corporate,224,6,1507.018,206.1019,6.666666666666668,2,3,2,7,At Risk
+JH-15430,Jennifer Halladay,Consumer,6,4,309.281,-24.077100000000005,31.428571428571434,5,1,1,7,Recent / Potential
+JH-15820,John Huston,Consumer,175,6,528.91,26.082199999999997,15.0,2,3,1,6,At Risk
+JH-15910,Jonathan Howell,Consumer,42,7,959.477,-13.554499999999996,14.444444444444443,4,4,1,9,Loyal Customers
+JH-15985,Joseph Holt,Consumer,30,6,7954.9980000000005,-644.6982,8.571428571428573,4,3,5,12,Loyal Customers
+JH-16180,Justin Hirsh,Consumer,406,4,2256.3940000000002,-96.95300000000002,22.000000000000004,1,1,3,5,Hibernating / Low-Engagement
+JJ-15445,Jennifer Jackson,Consumer,485,5,709.178,200.5558,6.666666666666667,1,2,1,4,Hibernating / Low-Engagement
+JJ-15760,Joel Jenkins,Home Office,754,2,195.0,34.449200000000005,6.666666666666667,1,1,1,3,Hibernating / Low-Engagement
+JK-15205,Jamie Kunitz,Consumer,62,5,4427.142,1219.983,13.076923076923078,3,2,5,10,Hibernating / Low-Engagement
+JK-15325,Jason Klamczynski,Corporate,288,3,383.812,55.32769999999999,10.0,1,1,1,3,Hibernating / Low-Engagement
+JK-15370,Jay Kimmel,Consumer,45,8,2709.632,330.2838,12.352941176470589,4,4,3,11,Loyal Customers
+JK-15625,Jim Karlsson,Consumer,62,7,3760.028,750.9485,11.666666666666668,3,4,4,11,Loyal Customers
+JK-15640,Jim Kriz,Home Office,181,9,4760.434,1172.5303,10.0,2,5,5,12,At Risk
+JK-15730,Joe Kamberova,Consumer,85,10,4867.2,55.0483,33.24999999999999,3,5,5,13,Loyal Customers
+JK-16090,Juliana Krohn,Consumer,29,3,3747.668,586.6625,20.0,4,1,4,9,Recent / Potential
+JK-16120,Julie Kriz,Home Office,118,10,2932.484,122.6566,20.58823529411765,2,5,4,11,At Risk
+JL-15130,Jack Lebron,Consumer,9,6,1214.956,-207.79559999999998,26.66666666666667,5,3,2,10,Loyal Customers
+JL-15175,James Lanier,Home Office,7,5,1571.523,209.2817,21.428571428571427,5,2,2,9,Recent / Potential
+JL-15235,Janet Lee,Consumer,120,5,2203.7,54.51740000000002,21.999999999999996,2,2,3,7,Hibernating / Low-Engagement
+JL-15505,Jeremy Lonsdale,Consumer,50,6,3173.874,591.7163,7.058823529411766,4,3,4,11,Loyal Customers
+JL-15835,John Lee,Consumer,22,11,9799.923,228.907,8.823529411764707,5,5,5,15,Champions
+JL-15850,John Lucas,Consumer,616,6,2725.256,779.9046,23.63636363636364,1,3,3,7,At Risk
+JM-15250,Janet Martin,Consumer,38,6,3159.1220000000003,19.82350000000004,28.947368421052634,4,3,4,11,Loyal Customers
+JM-15265,Janet Molinari,Corporate,38,5,1804.146,502.6143,13.846153846153847,4,2,3,9,Recent / Potential
+JM-15535,Jessica Myrick,Consumer,103,7,1733.443,356.5395,9.0,3,4,2,9,Loyal Customers
+JM-15580,Jill Matthias,Consumer,1,5,303.948,113.1204,11.428571428571429,5,2,1,8,Recent / Potential
+JM-15655,Jim Mitchum,Corporate,9,5,864.947,117.20400000000001,15.833333333333332,5,2,1,8,Recent / Potential
+JM-15865,John Murray,Consumer,110,7,7625.076000000001,1574.6163999999999,18.46153846153846,2,4,5,11,At Risk
+JM-16195,Justin MacKendrick,Consumer,58,10,2833.9260000000004,754.1144,6.315789473684211,3,5,4,12,Loyal Customers
+JO-15145,Jack O'Briant,Corporate,58,9,3254.949,581.4045,7.307692307692307,3,5,4,12,Loyal Customers
+JO-15280,Jas O'Carroll,Consumer,93,6,1934.272,202.13619999999997,17.272727272727273,3,3,3,9,Loyal Customers
+JO-15550,Jesus Ocampo,Home Office,216,5,1090.838,167.6709,23.636363636363633,2,2,2,6,Hibernating / Low-Engagement
+JP-15460,Jennifer Patt,Corporate,38,7,1669.135,429.7465,14.000000000000002,4,4,2,10,Loyal Customers
+JP-15520,Jeremy Pistek,Consumer,9,7,3635.594,757.1802,5.9375,5,4,4,13,Champions
+JP-16135,Julie Prescott,Home Office,103,9,1707.71,309.7116,15.384615384615385,3,5,2,10,Loyal Customers
+JR-15670,Jim Radford,Consumer,595,2,1156.658,-785.1645,30.0,1,1,2,4,Hibernating / Low-Engagement
+JR-15700,Jocasta Rupert,Consumer,69,1,863.88,107.985,20.0,3,1,1,5,Hibernating / Low-Engagement
+JR-16210,Justin Ritter,Corporate,34,5,2201.686,452.37300000000005,21.999999999999996,4,2,3,9,Recent / Potential
+JS-15595,Jill Stevenson,Corporate,120,4,1417.654,-175.54899999999998,31.25,2,1,2,5,Hibernating / Low-Engagement
+JS-15685,Jim Sink,Corporate,43,4,1131.0639999999999,-54.8692,20.90909090909091,4,1,2,7,Recent / Potential
+JS-15880,John Stevenson,Consumer,536,5,3868.02,564.9798000000001,14.666666666666666,1,2,4,7,Hibernating / Low-Engagement
+JS-15940,Joni Sundaresam,Home Office,465,5,469.169,-327.9336,33.75,1,2,1,4,Hibernating / Low-Engagement
+JS-16030,Joy Smith,Consumer,29,6,2516.494,-311.25749999999994,18.333333333333336,4,3,3,10,Loyal Customers
+JW-15220,Jane Waco,Corporate,43,6,7721.714,2173.7093999999997,7.142857142857142,4,3,5,12,Loyal Customers
+JW-15955,Joni Wasserman,Consumer,6,7,1244.086,-29.575899999999987,8.18181818181818,5,4,2,11,Loyal Customers
+JW-16075,Julia West,Consumer,463,4,1428.731,154.06369999999998,32.857142857142854,1,1,2,4,Hibernating / Low-Engagement
+KA-16525,Kelly Andreada,Consumer,37,7,1519.506,234.9194,5.454545454545456,4,4,2,10,Loyal Customers
+KB-16240,Karen Bern,Corporate,5,7,3152.6150000000002,763.9076,14.999999999999996,5,4,4,13,Champions
+KB-16315,Karl Braun,Consumer,297,9,1569.464,49.71929999999999,19.54545454545455,1,5,2,8,At Risk
+KB-16405,Katrina Bavinger,Home Office,118,3,908.821,274.297,4.444444444444445,2,1,1,4,Hibernating / Low-Engagement
+KB-16585,Ken Black,Corporate,231,12,2744.742,579.3551,10.869565217391305,1,5,3,9,At Risk
+KB-16600,Ken Brennan,Corporate,2,7,983.922,293.55240000000003,26.666666666666668,5,4,2,11,Loyal Customers
+KC-16255,Karen Carlisle,Corporate,409,6,2120.954,846.1217,2.0,1,3,3,7,At Risk
+KC-16540,Kelly Collister,Consumer,98,4,3908.262,709.4219,20.0,3,1,4,8,Hibernating / Low-Engagement
+KC-16675,Kimberly Carter,Corporate,58,4,1146.05,156.7797,8.571428571428573,3,1,2,6,Hibernating / Low-Engagement
+KD-16270,Karen Daniels,Consumer,486,5,8282.358,1107.6952000000003,18.750000000000004,1,2,5,8,Hibernating / Low-Engagement
+KD-16345,Katherine Ducich,Consumer,42,6,1888.964,328.5942,13.0,4,3,3,10,Loyal Customers
+KD-16495,Keith Dawkins,Corporate,113,12,8181.256,3038.6254,8.75,2,5,5,12,At Risk
+KD-16615,Ken Dana,Corporate,290,5,2243.5099999999998,539.7219,10.769230769230768,1,2,3,6,Hibernating / Low-Engagement
+KE-16420,Katrina Edelman,Corporate,27,8,1686.7312,397.87989999999996,21.46666666666667,5,4,2,11,Loyal Customers
+KF-16285,Karen Ferguson,Home Office,98,7,10604.266,1660.1386,3.333333333333334,3,4,5,12,Loyal Customers
+KH-16330,Katharine Harms,Corporate,41,8,3312.864,454.7871,13.88888888888889,4,4,4,12,Champions
+KH-16360,Katherine Hughes,Consumer,2,6,3100.612,528.2051,15.0,5,3,4,12,Loyal Customers
+KH-16510,Keith Herrera,Consumer,23,7,5952.859,656.1162,10.869565217391306,5,4,5,14,Champions
+KH-16630,Ken Heidel,Corporate,59,9,3918.9660000000003,727.3786,10.588235294117647,3,5,4,12,Loyal Customers
+KH-16690,Kristen Hastings,Corporate,3,7,5990.799,1227.5091,12.666666666666664,5,4,5,14,Champions
+KL-16555,Kelly Lampkin,Corporate,17,8,5016.488,-182.78130000000002,29.545454545454547,5,4,5,14,Champions
+KL-16645,Ken Lonsdale,Consumer,48,12,14175.229000000001,806.855,20.0,4,5,5,14,Champions
+KM-16225,Kalyca Meade,Corporate,15,6,2260.958,635.1057000000001,2.1052631578947367,5,3,3,11,Loyal Customers
+KM-16375,Katherine Murray,Home Office,57,8,5620.186,973.7901999999999,14.000000000000002,3,4,5,12,Loyal Customers
+KM-16660,Khloe Miller,Consumer,16,5,453.538,91.1391,4.444444444444445,5,2,1,8,Recent / Potential
+KM-16720,Kunst Miller,Consumer,29,8,4909.472,745.7685,8.92857142857143,4,4,5,13,Champions
+KN-16390,Katherine Nockton,Corporate,20,9,2617.272,-151.1518,21.764705882352942,5,5,3,13,Loyal Customers
+KN-16450,Kean Nguyen,Corporate,53,5,2171.962,114.3083,28.125,4,2,3,9,Recent / Potential
+KN-16705,Kristina Nunn,Home Office,99,8,2280.58,329.76250000000005,12.000000000000002,3,4,3,10,Loyal Customers
+KS-16300,Karen Seio,Corporate,296,3,88.472,0.11099999999999888,27.500000000000004,1,1,1,3,Hibernating / Low-Engagement
+KT-16465,Kean Takahito,Consumer,393,7,3057.1,254.0032,22.85714285714286,1,4,4,9,At Risk
+KT-16480,Kean Thornton,Consumer,101,10,4642.088400000001,194.0671,14.76923076923077,3,5,5,13,Loyal Customers
+KW-16435,Katrina Willman,Consumer,97,5,4416.5199999999995,1756.135,11.000000000000002,3,2,5,10,Hibernating / Low-Engagement
+KW-16570,Kelly Williams,Consumer,772,4,449.096,107.92699999999999,4.0,1,1,1,3,Hibernating / Low-Engagement
+LA-16780,Laura Armstrong,Corporate,155,11,8673.222,2059.1199,11.53846153846154,2,5,5,12,At Risk
+LB-16735,Larry Blacks,Consumer,49,3,50.188,18.6507,26.666666666666668,4,1,1,6,Recent / Potential
+LB-16795,Laurel Beltran,Home Office,153,8,4704.304,-40.13219999999996,23.478260869565215,2,4,5,11,At Risk
+LC-16870,Lena Cacioppo,Consumer,28,8,2580.7039999999997,-188.25110000000004,24.000000000000004,4,4,3,11,Loyal Customers
+LC-16885,Lena Creighton,Consumer,17,12,7663.126,1288.3469,15.65217391304348,5,5,5,15,Champions
+LC-16930,Linda Cazamias,Corporate,42,8,4492.946,288.26599999999996,17.142857142857146,4,4,5,13,Champions
+LC-16960,Lindsay Castell,Home Office,438,4,3246.626,299.48019999999997,28.57142857142857,1,1,4,6,Hibernating / Low-Engagement
+LC-17050,Liz Carlisle,Consumer,55,5,2095.064,86.77799999999999,27.222222222222225,3,2,3,8,Hibernating / Low-Engagement
+LC-17140,Logan Currie,Consumer,14,9,2633.582,231.12520000000004,18.421052631578945,5,5,3,13,Loyal Customers
+LD-16855,Lela Donovan,Corporate,554,1,5.304,0.4641,20.0,1,1,1,3,Hibernating / Low-Engagement
+LD-17005,Lisa DeCherney,Consumer,416,4,1961.934,557.1714,2.857142857142857,1,1,3,5,Hibernating / Low-Engagement
+LE-16810,Laurel Elliston,Consumer,22,6,1469.45,161.76489999999998,25.555555555555554,5,3,2,10,Loyal Customers
+LF-17185,Luke Foster,Consumer,23,7,3930.5089999999996,-3583.977,31.874999999999996,5,4,4,13,Champions
+LH-16750,Larry Hughes,Consumer,152,3,287.426,12.627699999999999,36.66666666666667,2,1,1,4,Hibernating / Low-Engagement
+LH-16900,Lena Hernandez,Consumer,22,9,2295.332,526.0727,12.666666666666664,5,5,3,13,Loyal Customers
+LH-17020,Lisa Hazard,Consumer,240,4,318.239,-242.73989999999998,46.666666666666664,1,1,1,3,Hibernating / Low-Engagement
+LH-17155,Logan Haushalter,Consumer,387,9,1739.689,316.5202,7.894736842105263,1,5,3,9,At Risk
+LL-16840,Lauren Leatherbury,Consumer,250,6,2741.2039999999997,560.0078,1.6666666666666667,1,3,3,7,At Risk
+LM-17065,Liz MacKendrick,Consumer,393,5,1346.774,-44.87799999999999,5.714285714285714,1,2,2,5,Hibernating / Low-Engagement
+LO-17170,Lori Olson,Corporate,3,5,644.35,150.1712,25.555555555555554,5,2,1,8,Recent / Potential
+LP-17080,Liz Pelletier,Consumer,41,4,756.606,110.7813,11.11111111111111,4,1,1,6,Recent / Potential
+LP-17095,Liz Preis,Consumer,10,7,3653.399,338.44539999999995,18.66666666666667,5,4,4,13,Champions
+LR-16915,Lena Radford,Consumer,27,6,5142.892,535.4764,17.5,5,3,5,13,Loyal Customers
+LR-17035,Lisa Ryan,Corporate,133,5,1879.306,-382.8079,27.499999999999996,2,2,3,7,Hibernating / Low-Engagement
+LS-16945,Linda Southworth,Corporate,179,6,2845.27,-318.77369999999996,30.71428571428571,2,3,4,9,At Risk
+LS-16975,Lindsay Shagiari,Home Office,21,9,2988.674,262.63669999999996,28.18181818181818,5,5,4,14,Champions
+LS-17200,Luke Schmidt,Corporate,97,6,1010.2560000000001,244.197,20.0,3,3,2,8,Loyal Customers
+LS-17230,Lycoris Saunders,Consumer,778,3,368.88000000000005,39.1952,11.666666666666666,1,1,1,3,Hibernating / Low-Engagement
+LS-17245,Lynn Smith,Consumer,35,6,1008.1360000000001,348.3584,8.333333333333332,4,3,2,9,Loyal Customers
+LT-16765,Larry Tron,Consumer,27,3,329.876,59.036,13.333333333333334,5,1,1,7,Recent / Potential
+LT-17110,Liz Thompson,Consumer,35,8,2936.252,320.973,24.642857142857146,4,4,4,12,Champions
+LW-16825,Laurel Workman,Corporate,89,5,2238.061,32.5767,20.666666666666668,3,2,3,8,Hibernating / Low-Engagement
+LW-16990,Lindsay Williams,Corporate,34,6,3230.308,662.8339000000001,10.909090909090908,4,3,4,11,Loyal Customers
+LW-17125,Liz Willingham,Consumer,206,3,1259.04,192.6312,0.0,2,1,2,5,Hibernating / Low-Engagement
+LW-17215,Luke Weiss,Consumer,22,7,5420.514,837.2411,16.666666666666668,5,4,5,14,Champions
+MA-17560,Matt Abelman,Home Office,65,11,4299.161,1240.2266,9.411764705882353,3,5,5,13,Loyal Customers
+MA-17995,Michelle Arnett,Home Office,187,6,2453.284,280.7822,4.166666666666666,2,3,3,8,At Risk
+MB-17305,Maria Bertelson,Consumer,49,10,1548.702,212.425,17.368421052631582,4,5,2,11,Loyal Customers
+MB-18085,Mick Brown,Consumer,45,7,1428.231,117.8057,20.0,4,4,2,10,Loyal Customers
+MC-17275,Marc Crier,Consumer,77,8,2725.982,461.0014,13.076923076923078,3,4,3,10,Loyal Customers
+MC-17425,Mark Cousins,Corporate,401,5,4432.138,1802.3903,12.0,1,2,5,8,Hibernating / Low-Engagement
+MC-17575,Matt Collins,Consumer,28,8,1303.893,210.7493,29.090909090909083,4,4,2,10,Loyal Customers
+MC-17590,Matt Collister,Corporate,52,6,2426.067,288.98409999999996,17.058823529411764,4,3,3,10,Loyal Customers
+MC-17605,Matt Connell,Corporate,113,8,2258.192,195.4486,22.22222222222222,2,4,3,9,At Risk
+MC-17635,Matthew Clasen,Corporate,190,4,795.154,-247.94350000000003,17.5,2,1,1,4,Hibernating / Low-Engagement
+MC-17845,Michael Chen,Consumer,2,7,3805.714,698.4174,10.0,5,4,4,13,Champions
+MC-18100,Mick Crebagga,Consumer,42,10,2218.98,-64.1668,26.842105263157894,4,5,3,12,Loyal Customers
+MC-18130,Mike Caudle,Corporate,371,5,1581.9979999999998,121.7565,5.454545454545456,1,2,2,5,Hibernating / Low-Engagement
+MD-17350,Maribeth Dona,Consumer,118,7,3766.382,-241.94999999999996,32.94117647058823,2,4,4,10,At Risk
+MD-17860,Michael Dominguez,Corporate,37,5,1204.91,-4.040300000000002,28.749999999999996,4,2,2,8,Recent / Potential
+ME-17320,Maria Etezadi,Home Office,43,10,10663.728000000001,1859.4695,13.181818181818183,4,5,5,14,Champions
+ME-17725,Max Engle,Consumer,29,8,1908.4532,77.81280000000001,22.461538461538456,4,4,3,11,Loyal Customers
+ME-18010,Michelle Ellison,Corporate,93,4,1256.944,107.3604,16.666666666666664,3,2,2,7,Hibernating / Low-Engagement
+MF-17665,Maureen Fritzler,Corporate,423,5,937.039,-341.52650000000006,13.749999999999998,1,2,1,4,Hibernating / Low-Engagement
+MF-18250,Monica Federle,Corporate,8,5,1758.3,456.86080000000004,6.666666666666667,5,2,3,10,Recent / Potential
+MG-17650,Matthew Grinstein,Home Office,30,7,3785.276,341.898,12.85714285714286,4,4,4,12,Champions
+MG-17680,Maureen Gastineau,Home Office,93,4,2350.188,25.888599999999972,22.5,3,2,3,8,Hibernating / Low-Engagement
+MG-17695,Maureen Gnade,Consumer,557,3,1342.282,-398.79319999999996,25.71428571428572,1,1,2,4,Hibernating / Low-Engagement
+MG-17875,Michael Grace,Home Office,117,5,1242.8329999999999,-470.7684,24.285714285714285,2,2,2,6,Hibernating / Low-Engagement
+MG-17890,Michael Granlund,Home Office,100,9,776.384,171.7372,11.923076923076922,3,5,1,9,Loyal Customers
+MG-18145,Mike Gockenbach,Consumer,85,4,3061.543,-93.603,18.75,3,2,4,9,Hibernating / Low-Engagement
+MG-18205,Mitch Gastineau,Corporate,265,1,16.739,-1.2453,44.99999999999999,1,1,1,3,Hibernating / Low-Engagement
+MH-17290,Marc Harrigan,Home Office,120,6,2394.025,28.761200000000038,18.84615384615385,2,3,3,8,At Risk
+MH-17440,Mark Haberlin,Corporate,378,4,400.016,61.428599999999996,7.777777777777778,1,2,1,4,Hibernating / Low-Engagement
+MH-17455,Mark Hamilton,Consumer,86,8,2456.1820000000002,484.77330000000006,16.363636363636363,3,4,3,10,Loyal Customers
+MH-17620,Matt Hagelstein,Corporate,156,4,1252.8,122.3612,23.333333333333336,2,2,2,6,Hibernating / Low-Engagement
+MH-17785,Maya Herman,Corporate,99,7,2203.7780000000002,238.5614,7.272727272727273,3,4,3,10,Loyal Customers
+MH-18025,Michelle Huthwaite,Consumer,50,5,2984.948,476.9032,13.0,4,2,4,10,Recent / Potential
+MH-18115,Mick Hernandez,Home Office,6,9,5503.093,170.9746,16.818181818181817,5,5,5,15,Champions
+MJ-17740,Max Jones,Consumer,23,7,6320.746,1054.5529000000001,21.333333333333336,5,4,5,14,Champions
+MK-17905,Michael Kennedy,Corporate,29,8,2302.368,-405.3559,30.0,4,4,3,11,Loyal Customers
+MK-18160,Mike Kennedy,Consumer,241,4,1031.602,227.83380000000002,8.18181818181818,1,2,2,5,Hibernating / Low-Engagement
+ML-17395,Marina Lichtenstein,Corporate,70,9,2722.843,684.9162,17.25,3,5,3,11,Loyal Customers
+ML-17410,Maris LaWare,Consumer,55,6,2921.5,-76.17550000000003,16.666666666666664,3,3,4,10,Loyal Customers
+ML-17755,Max Ludwig,Home Office,30,7,2071.9139999999998,409.51120000000003,10.769230769230768,4,4,3,11,Loyal Customers
+ML-18040,Michelle Lonsdale,Corporate,80,3,742.082,138.71620000000001,25.0,3,1,1,5,Hibernating / Low-Engagement
+ML-18265,Muhammed Lee,Consumer,101,2,162.232,42.6648,6.666666666666667,3,1,1,5,Hibernating / Low-Engagement
+MM-17260,Magdelene Morse,Consumer,169,4,1314.023,178.402,13.333333333333334,2,2,2,6,Hibernating / Low-Engagement
+MM-17920,Michael Moore,Consumer,8,11,3794.0800000000004,82.12499999999997,18.125000000000004,5,5,4,14,Champions
+MM-18055,Michelle Moray,Consumer,62,8,2749.881,-520.3443,21.052631578947366,3,4,3,10,Loyal Customers
+MM-18280,Muhammed MacIntyre,Corporate,86,9,775.414,58.8916,14.166666666666664,3,5,1,9,Loyal Customers
+MN-17935,Michael Nguyen,Consumer,35,6,2477.946,290.8227,26.000000000000007,4,3,3,10,Loyal Customers
+MO-17500,Mary O'Rourke,Consumer,73,4,922.487,59.357699999999994,22.000000000000004,3,2,1,6,Hibernating / Low-Engagement
+MO-17800,Meg O'Connel,Home Office,105,8,1687.0269999999998,169.34369999999998,16.36363636363636,2,4,2,8,At Risk
+MO-17950,Michael Oakman,Consumer,181,2,154.288,-82.0074,35.0,2,1,1,4,Hibernating / Low-Engagement
+MP-17470,Mark Packer,Home Office,720,7,3206.132,600.2873,12.142857142857142,1,4,4,9,At Risk
+MP-17965,Michael Paige,Corporate,73,9,3983.6420000000003,638.1563,25.5,3,5,4,12,Loyal Customers
+MP-18175,Mike Pelletier,Home Office,17,9,5087.92,226.4529,15.526315789473685,5,5,5,15,Champions
+MR-17545,Mathew Reese,Home Office,126,4,639.178,162.9363,20.000000000000004,2,2,1,5,Hibernating / Low-Engagement
+MS-17365,Maribeth Schnelling,Consumer,274,10,7443.6900000000005,844.9354999999998,16.041666666666668,1,5,5,11,At Risk
+MS-17530,MaryBeth Skach,Consumer,436,4,475.65599999999995,84.0268,15.714285714285717,1,2,1,4,Hibernating / Low-Engagement
+MS-17710,Maurice Satty,Consumer,415,6,1613.402,247.4348,22.000000000000004,1,3,2,6,At Risk
+MS-17770,Maxwell Schwartz,Consumer,122,9,3144.678,280.85839999999996,10.0,2,5,4,11,At Risk
+MS-17830,Melanie Seite,Consumer,454,4,370.348,19.431199999999997,18.000000000000004,1,2,1,4,Hibernating / Low-Engagement
+MS-17980,Michael Stewart,Corporate,27,6,855.116,55.226,17.272727272727273,5,3,1,9,Loyal Customers
+MT-17815,Meg Tillman,Consumer,50,6,2890.139,509.0068,12.999999999999998,4,3,4,11,Loyal Customers
+MT-18070,Michelle Tran,Home Office,204,4,1319.4498,-23.676300000000005,24.27272727272727,2,2,2,6,Hibernating / Low-Engagement
+MV-17485,Mark Van Huff,Consumer,28,9,1560.05,189.0258,24.000000000000004,4,5,2,11,Loyal Customers
+MV-18190,Mike Vittorini,Consumer,20,7,1734.574,273.8582,8.636363636363638,5,4,2,11,Loyal Customers
+MW-18220,Mitch Webber,Consumer,18,7,5341.900000000001,1238.422,7.8571428571428585,5,4,5,14,Champions
+MW-18235,Mitch Willingham,Corporate,45,2,5253.876,1665.516,6.666666666666667,4,1,5,10,Recent / Potential
+MY-17380,Maribeth Yedwab,Corporate,30,7,2254.285,319.1211,30.76923076923077,4,4,3,11,Loyal Customers
+MY-18295,Muhammed Yedwab,Corporate,72,11,4152.696,-371.7111,24.38095238095238,3,5,4,12,Loyal Customers
+MZ-17335,Maria Zettner,Home Office,31,4,593.606,85.01910000000001,6.666666666666667,4,2,1,7,Recent / Potential
+MZ-17515,Mary Zewe,Corporate,283,6,2564.906,787.7503,28.000000000000004,1,3,3,7,At Risk
+NB-18580,Nicole Brennan,Corporate,1166,2,273.87199999999996,24.788800000000002,10.0,1,1,1,3,Hibernating / Low-Engagement
+NB-18655,Nona Balk,Corporate,20,9,1972.599,117.6429,17.35294117647059,5,5,3,13,Loyal Customers
+NC-18340,Nat Carroll,Consumer,225,5,2461.404,580.3075,4.11764705882353,2,2,3,7,Hibernating / Low-Engagement
+NC-18415,Nathan Cano,Consumer,42,6,2218.9900000000002,-2204.8072,26.42857142857143,4,3,3,10,Loyal Customers
+NC-18535,Nick Crebassa,Corporate,7,7,8241.739,1314.758,13.666666666666666,5,4,5,14,Champions
+NC-18625,Noah Childs,Corporate,205,5,1821.742,-359.02099999999996,24.444444444444446,2,2,3,7,Hibernating / Low-Engagement
+ND-18370,Natalie DeCherney,Consumer,28,9,4326.139,353.64549999999997,21.111111111111114,4,5,5,14,Champions
+ND-18460,Neil Ducich,Corporate,184,6,2893.455,443.33680000000004,8.75,2,3,4,9,At Risk
+NF-18385,Natalie Fritzler,Consumer,80,7,8322.826,-1695.9714,25.0,3,4,5,12,Loyal Customers
+NF-18475,Neil Französisch,Home Office,527,4,377.16200000000003,85.92779999999999,25.0,1,2,1,4,Hibernating / Low-Engagement
+NF-18595,Nicole Fjeld,Home Office,115,7,2031.472,388.2131,11.666666666666666,2,4,3,9,At Risk
+NG-18355,Nat Gilpin,Corporate,49,5,1869.58,313.63349999999997,8.75,4,2,3,9,Recent / Potential
+NG-18430,Nathan Gelder,Consumer,49,5,1395.9379999999999,217.0893,11.11111111111111,4,2,2,8,Recent / Potential
+NH-18610,Nicole Hansen,Corporate,190,7,2673.29,760.1666,5.454545454545456,2,4,3,9,At Risk
+NK-18490,Neil Knudson,Home Office,71,7,572.048,121.2177,12.727272727272728,3,4,1,8,Loyal Customers
+NL-18310,Nancy Lomonaco,Home Office,59,4,1418.0900000000001,343.6381,6.000000000000001,3,2,2,7,Hibernating / Low-Engagement
+NM-18445,Nathan Mautz,Home Office,161,7,6459.344,2751.6848999999997,4.2857142857142865,2,4,5,11,At Risk
+NM-18520,Neoma Murray,Consumer,245,10,2161.979,788.9525000000001,26.0,1,5,3,9,At Risk
+NP-18325,Naresj Patel,Consumer,26,6,5529.62,1208.8890000000001,5.714285714285714,5,3,5,13,Loyal Customers
+NP-18670,Nora Paige,Consumer,59,5,3908.402,514.6002,2.0,3,2,4,9,Hibernating / Low-Engagement
+NP-18685,Nora Pelletier,Home Office,408,6,1228.698,514.5017,18.571428571428573,1,3,2,6,At Risk
+NP-18700,Nora Preis,Consumer,139,7,7903.1825,631.2282,19.615384615384617,2,4,5,11,At Risk
+NR-18550,Nick Radford,Consumer,211,5,2367.277,-25.148799999999966,22.30769230769231,2,2,3,7,Hibernating / Low-Engagement
+NS-18505,Neola Schneider,Consumer,7,4,2575.863,-12.303999999999997,20.666666666666668,5,2,3,10,Recent / Potential
+NS-18640,Noel Staavos,Corporate,175,13,2964.823,-234.7714,21.53846153846154,2,5,4,11,At Risk
+NW-18400,Natalie Webber,Consumer,173,7,7234.014,1023.123,21.363636363636367,2,4,5,11,At Risk
+NZ-18565,Nick Zandusky,Home Office,86,9,2488.31,402.4236,17.5,3,5,3,11,Loyal Customers
+ON-18715,Odella Nelson,Corporate,412,9,1567.52,-5.88900000000001,16.0,1,5,2,8,At Risk
+OT-18730,Olvera Toch,Consumer,66,5,3818.624,-925.1203,15.999999999999998,3,2,4,9,Hibernating / Low-Engagement
+PA-19060,Pete Armstrong,Home Office,104,6,729.408,225.8588,18.57142857142857,3,3,1,7,Loyal Customers
+PB-18805,Patrick Bzostek,Home Office,26,3,740.356,229.2257,12.0,5,1,1,7,Recent / Potential
+PB-19105,Peter Bühler,Consumer,58,4,688.324,218.15970000000002,12.000000000000002,3,2,1,6,Hibernating / Low-Engagement
+PB-19150,Philip Brown,Consumer,98,8,1456.95,280.6606,12.727272727272727,3,4,2,9,Loyal Customers
+PB-19210,Phillip Breyer,Corporate,689,2,132.738,21.897000000000002,10.0,1,1,1,3,Hibernating / Low-Engagement
+PC-18745,Pamela Coakley,Corporate,3,4,1832.064,272.685,22.000000000000004,5,2,3,10,Recent / Potential
+PC-19000,Pauline Chand,Home Office,883,2,1061.488,-184.3364,13.333333333333334,1,1,2,4,Hibernating / Low-Engagement
+PF-19120,Peter Fuller,Consumer,836,4,9062.864,-614.2943000000001,12.105263157894736,1,2,5,8,Hibernating / Low-Engagement
+PF-19165,Philip Fox,Consumer,197,6,2770.0,196.87389999999996,5.0,2,3,4,9,At Risk
+PF-19225,Phillip Flathmann,Consumer,115,5,2206.1279999999997,591.3118000000001,6.000000000000001,2,2,3,7,Hibernating / Low-Engagement
+PG-18820,Patrick Gardner,Consumer,37,13,3086.907,137.46130000000002,16.92307692307692,4,5,4,13,Champions
+PG-18895,Paul Gonzalez,Consumer,58,9,1987.164,334.5163,9.411764705882353,3,5,3,11,Loyal Customers
+PH-18790,Patricia Hirasaki,Home Office,71,1,729.648,47.8878,20.0,3,1,1,5,Hibernating / Low-Engagement
+PJ-18835,Patrick Jones,Corporate,40,8,1220.09,442.1355,7.6923076923076925,4,4,2,10,Loyal Customers
+PJ-19015,Pauline Johnson,Consumer,135,7,1824.2340000000002,682.9979000000001,8.0,2,4,3,9,At Risk
+PK-18910,Paul Knutson,Home Office,485,2,1441.152,-798.705,36.66666666666667,1,1,2,4,Hibernating / Low-Engagement
+PK-19075,Pete Kriz,Consumer,10,12,8646.934,2038.2676000000001,7.600000000000001,5,5,5,15,Champions
+PL-18925,Paul Lucas,Home Office,16,5,239.481,-0.7527000000000026,24.999999999999996,5,2,1,8,Recent / Potential
+PM-18940,Paul MacIntyre,Consumer,388,3,1405.402,157.8768,15.0,1,1,2,4,Hibernating / Low-Engagement
+PM-19135,Peter McVee,Home Office,52,4,4115.662,526.7537,12.857142857142856,4,2,4,10,Recent / Potential
+PN-18775,Parhena Norris,Home Office,31,8,1467.152,192.0396,12.307692307692307,4,4,2,10,Loyal Customers
+PO-18850,Patrick O'Brill,Consumer,5,11,7473.8282,38.47569999999996,21.0,5,5,5,15,Champions
+PO-18865,Patrick O'Donnell,Consumer,1,7,2493.214,437.8533,4.615384615384617,5,4,3,12,Loyal Customers
+PO-19180,Philisse Overcash,Home Office,161,9,4893.043,1155.4331,10.555555555555555,2,5,5,12,At Risk
+PO-19195,Phillina Ober,Home Office,87,5,1056.858,-49.70089999999999,19.0,3,2,2,7,Hibernating / Low-Engagement
+PP-18955,Paul Prost,Home Office,98,10,7252.608,1495.0854,10.882352941176471,3,5,5,13,Loyal Customers
+PR-18880,Patrick Ryan,Consumer,37,5,1840.178,247.6226,11.666666666666666,4,2,3,9,Recent / Potential
+PS-18760,Pamela Stobb,Consumer,108,6,2181.479,-134.441,22.380952380952376,2,3,3,8,At Risk
+PS-18970,Paul Stevenson,Home Office,70,8,1278.639,198.5099,5.384615384615384,3,4,2,9,Loyal Customers
+PS-19045,Penelope Sewall,Home Office,237,7,6843.634,1742.7296999999999,8.46153846153846,1,4,5,10,At Risk
+PT-19090,Pete Takahito,Consumer,72,4,160.572,-20.0508,37.14285714285714,3,2,1,6,Hibernating / Low-Engagement
+PV-18985,Paul Van Hugh,Home Office,90,5,2876.046,434.52840000000003,8.46153846153846,3,2,4,9,Hibernating / Low-Engagement
+PW-19030,Pauline Webber,Corporate,47,10,3454.916,803.8169,3.8461538461538463,4,5,4,13,Champions
+PW-19240,Pierre Wener,Consumer,466,7,3922.4150000000004,1290.354,17.083333333333332,1,4,4,9,At Risk
+QJ-19255,Quincy Jones,Corporate,26,9,6108.338,1203.6768,12.307692307692308,5,5,5,15,Champions
+RA-19285,Ralph Arnett,Consumer,6,9,2617.906,546.0882,16.470588235294116,5,5,3,13,Loyal Customers
+RA-19885,Ruben Ausman,Corporate,44,7,3832.314,1292.8656,4.000000000000001,4,4,4,12,Champions
+RA-19915,Russell Applegate,Consumer,13,9,4793.543,304.8673,27.954545454545453,5,5,5,15,Champions
+RA-19945,Ryan Akin,Consumer,62,5,1686.9225,-445.695,31.666666666666664,3,2,2,7,Hibernating / Low-Engagement
+RB-19330,Randy Bradley,Consumer,69,2,1008.1959999999999,-164.40619999999998,31.666666666666664,3,1,2,6,Hibernating / Low-Engagement
+RB-19360,Raymond Buch,Consumer,97,6,15117.339,6976.0959,9.444444444444443,3,3,5,11,Loyal Customers
+RB-19435,Richard Bierner,Consumer,20,8,2663.0860000000002,477.23990000000003,16.249999999999996,5,4,3,12,Loyal Customers
+RB-19465,Rick Bensley,Home Office,10,12,4715.466,640.5466,13.47826086956522,5,5,5,15,Champions
+RB-19570,Rob Beeghly,Consumer,26,5,528.546,76.8879,16.666666666666664,5,2,1,8,Recent / Potential
+RB-19645,Robert Barroso,Corporate,650,5,221.084,72.679,14.285714285714285,1,2,1,4,Hibernating / Low-Engagement
+RB-19705,Roger Barcio,Home Office,55,4,2067.45,243.07549999999998,15.714285714285717,3,2,3,8,Hibernating / Low-Engagement
+RB-19795,Ross Baird,Home Office,33,8,5633.316000000001,-461.73319999999995,25.0,4,4,5,13,Champions
+RC-19825,Roy Collins,Consumer,371,6,966.409,63.991400000000006,11.000000000000002,1,3,2,6,At Risk
+RC-19960,Ryan Crowe,Consumer,111,6,885.752,10.563300000000002,17.272727272727273,2,3,1,6,At Risk
+RD-19480,Rick Duston,Consumer,73,8,4272.93,480.594,10.666666666666666,3,4,4,11,Loyal Customers
+RD-19585,Rob Dowd,Consumer,181,10,2912.8940000000002,734.5158,3.157894736842106,2,5,4,11,At Risk
+RD-19660,Robert Dilbeck,Home Office,115,5,2786.632,835.772,8.0,2,2,4,8,Hibernating / Low-Engagement
+RD-19720,Roger Demir,Consumer,22,10,1419.737,207.3304,15.749999999999996,5,5,2,12,Loyal Customers
+RD-19810,Ross DeVincentis,Home Office,15,8,1137.616,318.4625,18.75,5,4,2,11,Loyal Customers
+RD-19900,Ruben Dartt,Consumer,115,9,3133.924,455.5292,5.714285714285714,2,5,4,11,At Risk
+RD-19930,Russell D'Ascenzo,Consumer,43,4,970.9420000000001,35.05740000000001,31.000000000000007,4,2,2,8,Recent / Potential
+RE-19405,Ricardo Emerson,Consumer,1098,1,48.36,6.045,20.0,1,1,1,3,Hibernating / Low-Engagement
+RE-19450,Richard Eichhorn,Consumer,303,5,876.696,209.2294,13.333333333333334,1,2,1,4,Hibernating / Low-Engagement
+RF-19345,Randy Ferguson,Corporate,392,8,3309.15,633.7072000000001,13.750000000000002,1,4,4,9,At Risk
+RF-19735,Roland Fjeld,Consumer,90,7,2341.2960000000003,711.6168,1.4285714285714286,3,4,3,10,Loyal Customers
+RF-19840,Roy Französisch,Consumer,7,8,945.222,280.0261,8.18181818181818,5,4,1,10,Loyal Customers
+RH-19495,Rick Hansen,Consumer,33,5,3621.3759999999997,563.7877,10.0,4,2,4,10,Recent / Potential
+RH-19510,Rick Huthwaite,Home Office,469,6,6979.18,1289.4535,3.3333333333333335,1,3,5,9,At Risk
+RH-19555,Ritsa Hightower,Consumer,521,2,740.382,0.30570000000000164,53.333333333333336,1,1,1,3,Hibernating / Low-Engagement
+RH-19600,Rob Haberlin,Consumer,536,3,2085.7400000000002,172.6261,10.909090909090912,1,1,3,5,Hibernating / Low-Engagement
+RK-19300,Ralph Kennedy,Consumer,120,3,1460.192,269.688,7.500000000000001,2,1,2,5,Hibernating / Low-Engagement
+RL-19615,Rob Lucas,Consumer,122,8,6234.91,488.14840000000004,21.875,2,4,5,11,At Risk
+RM-19375,Raymond Messe,Consumer,347,6,1453.474,392.1499,4.444444444444445,1,3,2,6,At Risk
+RM-19675,Robert Marley,Home Office,7,5,5979.0960000000005,1902.5438000000001,4.545454545454546,5,2,5,12,Recent / Potential
+RM-19750,Roland Murray,Consumer,300,1,98.35,28.6879,0.0,1,1,1,3,Hibernating / Low-Engagement
+RO-19780,Rose O'Brian,Consumer,36,7,3815.478,-1262.5716000000002,29.166666666666668,4,4,4,12,Champions
+RP-19270,Rachel Payne,Corporate,498,4,954.6452,59.538399999999996,19.333333333333332,1,2,1,4,Hibernating / Low-Engagement
+RP-19390,Resi Pölking,Consumer,34,12,5153.084,465.25030000000015,14.799999999999997,4,5,5,14,Champions
+RP-19855,Roy Phan,Corporate,29,8,2170.716,594.5868,13.333333333333334,4,4,3,11,Loyal Customers
+RR-19315,Ralph Ritter,Consumer,20,2,615.932,-73.835,27.500000000000004,5,1,1,7,Recent / Potential
+RR-19525,Rick Reed,Corporate,171,6,3302.2619999999997,721.6826,6.000000000000001,2,3,4,9,At Risk
+RS-19420,Ricardo Sperren,Corporate,77,5,3221.29,633.4513999999999,0.0,3,2,4,9,Hibernating / Low-Engagement
+RS-19765,Roland Schwarz,Corporate,37,8,4159.7699999999995,1206.3851,11.428571428571429,4,4,4,12,Champions
+RS-19870,Roy Skaria,Home Office,20,2,22.328,9.5838,6.666666666666667,5,1,1,7,Recent / Potential
+RW-19540,Rick Wilson,Corporate,121,7,7397.401,1586.6273,13.47826086956522,2,4,5,11,At Risk
+RW-19630,Rob Williams,Corporate,90,9,3279.746,698.8325,13.750000000000002,3,5,4,12,Loyal Customers
+RW-19690,Robert Waldorf,Consumer,80,5,3495.646,707.5503,7.333333333333332,3,2,4,9,Hibernating / Low-Engagement
+SA-20830,Sue Ann Reed,Consumer,64,10,4767.3415,610.1496000000001,19.28571428571429,3,5,5,13,Loyal Customers
+SB-20170,Sarah Bern,Consumer,202,3,1348.02,157.6658,18.571428571428573,2,1,2,5,Hibernating / Low-Engagement
+SB-20185,Sarah Brown,Consumer,189,6,6410.996,885.4623999999999,14.166666666666666,2,3,5,10,At Risk
+SB-20290,Sean Braxton,Corporate,48,7,8057.891,-2082.7451,24.117647058823525,4,4,5,13,Champions
+SC-20020,Sam Craven,Consumer,782,5,3362.9636,-317.0508,21.88235294117647,1,2,4,7,Hibernating / Low-Engagement
+SC-20050,Sample Company A,Home Office,41,9,4624.572,1011.7443,18.66666666666667,4,5,5,14,Champions
+SC-20095,Sanjit Chand,Consumer,351,9,14142.333999999999,5757.411899999999,6.363636363636364,1,5,5,11,At Risk
+SC-20230,Scot Coram,Corporate,150,4,4371.9580000000005,440.14099999999996,10.909090909090912,2,2,5,9,Hibernating / Low-Engagement
+SC-20260,Scott Cohen,Corporate,188,8,3729.7929999999997,671.0033999999999,19.72222222222222,2,4,4,10,At Risk
+SC-20305,Sean Christensen,Consumer,30,7,3979.065,229.1617,21.666666666666664,4,4,4,12,Champions
+SC-20380,Shahid Collister,Consumer,31,9,5992.536,236.66149999999996,19.000000000000004,4,5,5,14,Champions
+SC-20440,Shaun Chance,Corporate,37,7,1874.998,379.5611,27.999999999999996,4,4,3,11,Loyal Customers
+SC-20575,Sonia Cooley,Consumer,93,5,902.7280000000001,100.2253,34.28571428571429,3,2,1,6,Hibernating / Low-Engagement
+SC-20680,Steve Carroll,Home Office,127,6,1254.64,370.1578,0.0,2,3,2,7,At Risk
+SC-20695,Steve Chapman,Corporate,90,10,2576.408,611.8291,15.714285714285717,3,5,3,11,Loyal Customers
+SC-20725,Steven Cartwright,Consumer,188,11,5226.21,1276.6513,15.000000000000002,2,5,5,12,At Risk
+SC-20770,Stewart Carmichael,Corporate,42,7,4492.657,-671.1874,30.476190476190485,4,4,5,13,Champions
+SC-20800,Stuart Calhoun,Consumer,31,4,279.25600000000003,51.8252,12.000000000000002,4,2,1,7,Recent / Potential
+SC-20845,Sung Chung,Consumer,132,2,280.632,31.1757,20.0,2,1,1,4,Hibernating / Low-Engagement
+SD-20485,Shirley Daniels,Home Office,201,9,6121.114,1985.1671999999999,10.476190476190476,2,5,5,12,At Risk
+SE-20110,Sanjit Engle,Consumer,10,11,12209.438000000002,2650.6769,11.05263157894737,5,5,5,15,Champions
+SF-20065,Sandra Flanagan,Consumer,60,7,763.5459999999999,228.1623,10.0,3,4,1,8,Loyal Customers
+SF-20200,Sarah Foster,Consumer,60,9,3422.7859999999996,286.9046,12.666666666666664,3,5,4,12,Loyal Customers
+SF-20965,Sylvia Foulston,Corporate,49,9,3336.535,539.9352,27.058823529411768,4,5,4,13,Champions
+SG-20080,Sandra Glassco,Consumer,9,3,3406.5809999999997,570.438,6.818181818181819,5,1,4,10,Recent / Potential
+SG-20470,Sheri Gordon,Consumer,184,8,1884.798,-119.0105,15.0,2,4,3,9,At Risk
+SG-20605,Speros Goranitis,Consumer,109,6,3124.832,463.269,9.23076923076923,2,3,4,9,At Risk
+SG-20890,Susan Gilcrest,Corporate,227,3,47.946,-3.7073,40.0,1,1,1,3,Hibernating / Low-Engagement
+SH-19975,Sally Hughsby,Corporate,30,13,3406.8395,558.4739999999999,13.620689655172413,4,5,4,13,Champions
+SH-20395,Shahid Hopkins,Consumer,24,10,2180.718,-144.5229,23.333333333333332,5,5,3,13,Loyal Customers
+SH-20635,Stefanie Holloman,Corporate,766,2,2096.392,260.6258,20.0,1,1,3,5,Hibernating / Low-Engagement
+SJ-20125,Sanjit Jacobs,Home Office,96,12,3949.656,144.1189,23.333333333333332,3,5,4,12,Loyal Customers
+SJ-20215,Sarah Jordon,Consumer,30,6,1341.036,-23.5137,37.0,4,3,2,9,Loyal Customers
+SJ-20500,Shirley Jackson,Consumer,254,5,1318.776,68.09629999999999,14.285714285714285,1,2,2,5,Hibernating / Low-Engagement
+SK-19990,Sally Knutson,Consumer,9,3,883.409,168.7933,22.000000000000004,5,1,1,7,Recent / Potential
+SL-20155,Sara Luxemburg,Home Office,71,7,3053.012,527.9715,17.77777777777778,3,4,4,11,Loyal Customers
+SM-20005,Sally Matthias,Consumer,423,4,244.49399999999997,-26.5927,26.666666666666668,1,2,1,4,Hibernating / Low-Engagement
+SM-20320,Sean Miller,Home Office,80,5,25043.05,-1980.7393,24.66666666666667,3,2,5,10,Hibernating / Low-Engagement
+SM-20905,Susan MacKendrick,Consumer,608,1,1043.041,-237.2885,28.333333333333332,1,1,2,4,Hibernating / Low-Engagement
+SM-20950,Suzanne McNair,Corporate,26,12,5563.392,581.5741999999999,12.727272727272728,5,5,5,15,Champions
+SN-20560,Skye Norling,Home Office,112,6,1860.418,-716.8565000000001,17.333333333333332,2,3,3,8,At Risk
+SN-20710,Steve Nguyen,Home Office,80,7,3127.9592,481.74989999999997,11.68421052631579,3,4,4,11,Loyal Customers
+SO-20335,Sean O'Donnell,Consumer,30,6,2602.5755,-81.0858,13.666666666666666,4,3,3,10,Loyal Customers
+SP-20545,Sibella Parks,Corporate,329,6,1306.086,-118.77570000000001,26.000000000000007,1,3,2,6,At Risk
+SP-20620,Stefania Perrino,Corporate,48,9,5440.319,-270.42819999999995,25.0,4,5,5,14,Champions
+SP-20650,Stephanie Phelps,Corporate,388,9,1872.4360000000001,268.4782,15.333333333333336,1,5,3,9,At Risk
+SP-20860,Sung Pak,Corporate,80,10,4282.94,566.7226,20.833333333333336,3,5,5,13,Loyal Customers
+SP-20920,Susan Pistek,Consumer,71,6,3990.689,14.692400000000003,27.142857142857146,3,3,4,10,Loyal Customers
+SR-20425,Sharelle Roach,Home Office,9,5,3233.481,-3333.9144,36.666666666666664,5,2,4,11,Recent / Potential
+SR-20740,Steven Roelle,Home Office,197,8,4345.8859999999995,1990.4243999999999,3.3333333333333335,2,4,5,11,At Risk
+SS-20140,Saphhira Shifley,Corporate,16,8,1324.028,332.3487,11.428571428571429,5,4,2,11,Loyal Customers
+SS-20410,Shahid Shariari,Consumer,111,6,3056.8070000000002,-1010.9738,25.83333333333333,2,3,4,9,At Risk
+SS-20515,Shirley Schmidt,Home Office,493,3,613.4,199.93449999999999,0.0,1,1,1,3,Hibernating / Low-Engagement
+SS-20590,Sonia Sunley,Consumer,434,6,418.49,135.5401,0.0,1,3,1,5,At Risk
+SS-20875,Sung Shariari,Consumer,121,5,964.636,-75.586,24.000000000000004,2,2,2,6,Hibernating / Low-Engagement
+ST-20530,Shui Tom,Consumer,126,7,433.34000000000003,84.4419,20.000000000000007,2,4,1,7,At Risk
+SU-20665,Stephanie Ulpright,Home Office,21,7,2595.364,763.4719,13.333333333333336,5,4,3,12,Loyal Customers
+SV-20365,Seth Vernon,Consumer,102,10,11470.949999999999,1199.4242,15.625,3,5,5,13,Loyal Customers
+SV-20785,Stewart Visinsky,Consumer,322,9,4105.305,485.0272,18.4,1,5,4,10,At Risk
+SV-20815,Stuart Van,Corporate,77,4,1271.0900000000001,199.6502,20.0,3,2,2,7,Hibernating / Low-Engagement
+SV-20935,Susan Vittorini,Consumer,3,8,1903.491,106.8912,23.076923076923077,5,4,3,12,Loyal Customers
+SW-20245,Scot Wooten,Consumer,82,7,1085.078,-19.60620000000001,25.999999999999996,3,4,2,9,Loyal Customers
+SW-20275,Scott Williamson,Consumer,31,6,1966.65,332.8725,2.857142857142857,4,3,3,10,Loyal Customers
+SW-20350,Sean Wendt,Home Office,163,3,1019.044,95.8383,21.666666666666664,2,1,2,5,Hibernating / Low-Engagement
+SW-20455,Shaun Weien,Consumer,163,7,2921.544,793.6548,11.11111111111111,2,4,4,10,At Risk
+SW-20755,Steven Ward,Corporate,536,2,758.6959999999999,68.2416,10.0,1,1,1,3,Hibernating / Low-Engagement
+SZ-20035,Sam Zeldin,Home Office,36,11,3625.329,366.43030000000005,22.000000000000004,4,5,4,13,Champions
+TA-21385,Tom Ashbrook,Home Office,70,4,14595.62,4703.7883,8.0,3,2,5,10,Hibernating / Low-Engagement
+TB-21055,Ted Butterfield,Consumer,120,5,1467.881,390.2113,5.555555555555555,2,2,2,6,Hibernating / Low-Engagement
+TB-21175,Thomas Boland,Corporate,59,4,3589.296,829.1635,9.090909090909092,3,2,4,9,Hibernating / Low-Engagement
+TB-21190,Thomas Brumley,Home Office,50,4,816.1740000000001,179.0038,2.5,4,2,1,7,Recent / Potential
+TB-21250,Tim Brockman,Consumer,351,7,1602.376,260.6155,24.73684210526316,1,4,2,7,At Risk
+TB-21280,Toby Braunhardt,Consumer,585,6,2198.45,490.9567,10.0,1,3,3,7,At Risk
+TB-21355,Todd Boyes,Corporate,147,5,834.328,268.967,6.153846153846154,2,2,1,5,Hibernating / Low-Engagement
+TB-21400,Tom Boeckenhauer,Consumer,203,7,9133.99,2798.3689,7.0588235294117645,2,4,5,11,At Risk
+TB-21520,Tracy Blumstein,Consumer,108,9,4737.486,-1603.0451,26.5,2,5,5,12,At Risk
+TB-21595,Troy Blackwell,Consumer,286,5,1387.559,-136.4091,27.142857142857142,1,2,2,5,Hibernating / Low-Engagement
+TB-21625,Trudy Brown,Consumer,31,9,2797.668,379.882,13.999999999999998,4,5,4,13,Champions
+TC-20980,Tamara Chand,Corporate,401,5,19052.218,8981.323900000001,11.666666666666666,1,2,5,8,Hibernating / Low-Engagement
+TC-21145,Theresa Coyne,Corporate,107,1,1038.26,265.5332,0.0,2,1,2,5,Hibernating / Low-Engagement
+TC-21295,Toby Carlisle,Consumer,28,8,4266.812,606.3727,13.125,4,4,4,12,Champions
+TC-21475,Tony Chapman,Home Office,154,9,1244.976,119.104,26.363636363636367,2,5,2,9,At Risk
+TC-21535,Tracy Collins,Home Office,5,7,742.5580000000001,217.933,11.000000000000002,5,4,1,10,Loyal Customers
+TD-20995,Tamara Dahlen,Consumer,38,9,1434.5480000000002,88.1897,24.375,4,5,2,11,Loyal Customers
+TG-21310,Toby Gnade,Consumer,339,5,3058.372,682.1704,21.11111111111111,1,3,4,8,At Risk
+TG-21640,Trudy Glocke,Consumer,115,4,2074.661,365.7205,13.0,2,2,3,7,Hibernating / Low-Engagement
+TH-21100,Thea Hendricks,Consumer,346,5,2422.824,-135.2125,17.142857142857142,1,3,3,7,At Risk
+TH-21115,Thea Hudgings,Corporate,59,4,2942.772,-252.5539,23.333333333333332,3,2,4,9,Hibernating / Low-Engagement
+TH-21235,Tiffany House,Corporate,118,8,1022.201,92.729,20.76923076923077,2,4,2,8,At Risk
+TH-21550,Tracy Hopkins,Home Office,73,7,4234.0960000000005,-571.9678,6.9230769230769225,3,4,4,11,Loyal Customers
+TM-21010,Tamara Manning,Consumer,104,8,2955.2259999999997,573.3013,5.263157894736842,3,4,4,11,Loyal Customers
+TM-21490,Tony Molinari,Consumer,131,3,1094.6779999999999,292.52099999999996,5.0,2,1,2,5,Hibernating / Low-Engagement
+TN-21040,Tanja Norvell,Home Office,91,7,3130.221,-692.0452,20.000000000000004,3,4,4,11,Loyal Customers
+TP-21130,Theone Pippenger,Consumer,9,9,4454.0560000000005,1129.1261,8.75,5,5,5,15,Champions
+TP-21415,Tom Prescott,Consumer,105,5,5329.0048,-1087.3898,46.2,2,3,5,10,At Risk
+TP-21565,Tracy Poddar,Corporate,352,4,1936.6399999999999,139.22869999999995,24.000000000000004,1,2,3,6,Hibernating / Low-Engagement
+TR-21325,Toby Ritter,Consumer,194,5,675.9419999999999,220.36440000000002,2.857142857142857,2,3,1,6,At Risk
+TS-21085,Thais Sissman,Consumer,359,2,4.833,-3.3156,70.0,1,1,1,3,Hibernating / Low-Engagement
+TS-21160,Theresa Swint,Corporate,506,6,2163.6240000000003,260.87440000000004,22.352941176470587,1,3,3,7,At Risk
+TS-21205,Thomas Seio,Corporate,199,7,5371.09,862.8877,15.789473684210531,2,4,5,11,At Risk
+TS-21340,Toby Swindell,Consumer,227,5,974.7819999999999,-184.97889999999998,28.33333333333334,1,3,2,6,At Risk
+TS-21370,Todd Sumrall,Corporate,37,6,11891.751,2371.7144000000003,11.666666666666668,4,3,5,12,Loyal Customers
+TS-21430,Tom Stivers,Corporate,173,5,2054.14,48.70169999999999,15.714285714285712,2,3,3,8,At Risk
+TS-21505,Tony Sayre,Consumer,12,6,2243.274,11.377899999999983,19.28571428571429,5,3,3,11,Loyal Customers
+TS-21610,Troy Staebel,Consumer,56,7,2820.424,-294.6981,37.27272727272728,3,4,4,11,Loyal Customers
+TS-21655,Trudy Schmidt,Consumer,239,5,3368.094,220.91629999999998,19.28571428571429,1,3,4,8,At Risk
+TT-21070,Ted Trevino,Consumer,32,7,4915.602,751.9567,11.428571428571429,4,4,5,13,Champions
+TT-21220,Thomas Thornton,Consumer,184,8,1427.0439999999999,278.7371,21.333333333333336,2,4,2,8,At Risk
+TT-21265,Tim Taslimi,Corporate,408,3,439.5,93.9162,0.0,1,1,1,3,Hibernating / Low-Engagement
+TT-21460,Tonja Turnell,Home Office,13,7,5364.808,1124.4999,12.85714285714286,5,4,5,14,Champions
+TW-21025,Tamara Willingham,Home Office,65,7,5278.826,737.3905,10.0,3,4,5,12,Loyal Customers
+TZ-21580,Tracy Zic,Consumer,36,4,1707.286,224.8887,8.88888888888889,4,2,2,8,Recent / Potential
+VB-21745,Victoria Brennan,Corporate,55,6,2005.596,371.2398,17.0,3,3,3,9,Loyal Customers
+VD-21670,Valerie Dominguez,Consumer,583,6,6442.254,1617.7874000000002,7.500000000000001,1,3,5,9,At Risk
+VF-21715,Vicky Freymann,Home Office,14,5,847.944,-96.27799999999999,6.363636363636363,5,3,1,9,Loyal Customers
+VG-21790,Vivek Gonzalez,Consumer,155,6,846.01,143.6268,7.500000000000001,2,3,1,6,At Risk
+VG-21805,Vivek Grady,Corporate,287,5,427.372,-52.333,10.000000000000002,1,3,1,5,At Risk
+VM-21685,Valerie Mitchum,Home Office,55,7,2454.866,513.5269,10.0,3,4,3,10,Loyal Customers
+VM-21835,Vivian Mathis,Consumer,118,5,380.69,116.6373,11.249999999999998,2,3,1,6,At Risk
+VP-21730,Victor Preis,Home Office,31,3,993.9019999999999,205.3888,4.0,4,1,2,7,Recent / Potential
+VP-21760,Victoria Pisteka,Corporate,76,7,3360.526,-1018.7768,17.142857142857146,3,4,4,11,Loyal Customers
+VS-21820,Vivek Sundaresam,Consumer,222,4,1055.981,-262.8093,47.5,2,2,2,6,Hibernating / Low-Engagement
+VT-21700,Valerie Takahito,Home Office,1001,2,1736.596,-224.08889999999997,33.33333333333333,1,1,2,4,Hibernating / Low-Engagement
+VW-21775,Victoria Wilson,Corporate,29,10,6134.0380000000005,-874.6645,16.11111111111111,4,5,5,14,Champions
+WB-21850,William Brown,Consumer,21,11,6160.102,714.3311,20.54054054054054,5,5,5,15,Champions
+XP-21865,Xylona Preis,Consumer,44,11,2374.658,621.23,4.642857142857143,4,5,3,12,Loyal Customers
+YC-21895,Yoseph Carroll,Corporate,5,5,5454.35,1305.629,7.500000000000001,5,3,5,13,Loyal Customers
+YS-21880,Yana Sorensen,Corporate,10,8,6720.4439999999995,1778.2923,5.000000000000001,5,4,5,14,Champions
+ZC-21910,Zuschuss Carroll,Consumer,55,13,8025.707,-1032.1490000000001,25.483870967741932,3,5,5,13,Loyal Customers
+ZD-21925,Zuschuss Donatelli,Consumer,203,5,1493.944,249.1307,11.11111111111111,2,3,2,7,At Risk
